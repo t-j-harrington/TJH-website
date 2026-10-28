@@ -6,6 +6,8 @@ Guidance for Claude Code when working in this repository.
 
 Astro + Starlight personal/portfolio site (`astro.config.mjs` defines the sidebar structure and Starlight config). Content lives in `src/content/docs/`. Images live in `src/assets/` (imported and optimized via `astro:assets`) except for `public/favicon.svg` and `public/thomas-harrington-cv.pdf`, which need stable raw URLs and so are intentionally excluded from the image pipeline.
 
+The site is static (GitHub Pages). The one dynamic feature, the tanka generator in Projects, calls a separate Cloudflare Worker in `worker/` (its own package, not part of the Astro build; see `worker/README.md`). Its mora counter lives in `src/lib/mora.ts`. Run tests with `npm test` at the root and in `worker/` (Node's built-in test runner, no extra dependencies).
+
 Asset and content filenames use lowercase kebab-case throughout (e.g. `headshot-dark.png`, `th-logo-dark.svg`). Keep new files consistent with this.
 
 Before making any visual change (colours, fonts, images, logos, component styling), read `docs/style-guide.md` and follow it. Keep it up to date when styling decisions change.

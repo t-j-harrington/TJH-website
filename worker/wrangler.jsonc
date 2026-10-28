@@ -1,0 +1,29 @@
+// Cloudflare Worker that proxies the tanka generator (src/content/docs/projects/tanka-generator.mdx) to OpenRouter.
+// The API key is a secret, not a var: set it with `npx wrangler secret put OPENROUTER_API_KEY` (production) or in
+// `.dev.vars` (local, gitignored; see .dev.vars.example).
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "tanka-proxy",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-10-20",
+	"observability": { "enabled": true },
+	// Served on a subdomain of the site, since its DNS is already on Cloudflare. Wrangler creates the DNS record on deploy.
+	"routes": [{ "pattern": "tanka-api.tjharrington.co.uk", "custom_domain": true }],
+	"vars": {
+		// OpenRouter model IDs, comma-separated: each is tried in turn if the one before is unavailable. Gemma is first
+		// because it's multilingual and doesn't reason by default; openrouter/free (any free model, but every free model
+		// can reason, so they're slower and use more tokens) is the last resort. A cheap paid model can go here too.
+		"MODEL": "google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free,openrouter/free",
+		// Includes hidden reasoning tokens. Free reasoning models used up budgets of 400 and then 1,200 tokens thinking and
+		// returned no poem, so this leaves room for both. Free models cost nothing per token; the cost is waiting time.
+		"MAX_TOKENS": "4000",
+		"TEMPERATURE": "0.7",
+		"ALLOWED_ORIGINS": "https://tjharrington.co.uk",
+		"SITE_URL": "https://tjharrington.co.uk"
+	},
+	"durable_objects": {
+		"bindings": [{ "name": "RATE_LIMITER", "class_name": "RateLimiter" }]
+	},
+	// SQLite-backed, which is what the Workers free plan supports.
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["RateLimiter"] }]
+}

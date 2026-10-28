@@ -14,6 +14,8 @@ export default defineConfig({
 				'@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css',
 				'@fontsource-variable/atkinson-hyperlegible-mono/wght.css',
 				'@fontsource-variable/atkinson-hyperlegible-mono/wght-italic.css',
+				// Fallback for Japanese text (Atkinson has no CJK glyphs). Subset by unicode-range, so only downloaded when used.
+				'@fontsource-variable/noto-sans-jp/wght.css',
 				'./src/styles/custom.css'
 			],
 			logo: {
@@ -80,7 +82,14 @@ export default defineConfig({
 							collapsed: true,
 						},
 					]
-				},				
+				},
+				{
+					label: 'Projects',
+					items: [
+						{slug: 'projects/tanka-generator'}
+					],
+					collapsed: true,
+				},
 				{
 					label: 'JA > EN Translation',
 					items: [
