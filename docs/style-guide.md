@@ -20,8 +20,8 @@ Use the tokens, never the hex values. The values are listed here for reference o
 
 | Role | Token | Value | Notes |
 | --- | --- | --- | --- |
-| Primary accent (both themes) | `--sl-color-accent` | `#ff3855` | Brand red-pink. Used for links, hero roles and the logo mark. |
-| Accent high, dark mode | `--sl-color-accent-high` | `#73deff` | Cyan. Used for the wordmark in dark mode. |
+| Primary accent (both themes) | `--sl-color-accent` | `#ff3855` | Brand red-pink. Used for links and the light-mode logo mark. |
+| Accent high, dark mode | `--sl-color-accent-high` | `#73deff` | Cyan. Used for the wordmark and hero roles in dark mode. |
 | Accent high, light mode | `--sl-color-accent-high` | `#640101` | Deep red. |
 | Accent low, dark mode | `--sl-color-accent-low` | `#450d08` | Tinted backgrounds. |
 | Accent low, light mode | `--sl-color-accent-low` | `#ffc8bf` | Tinted backgrounds. |
@@ -49,7 +49,8 @@ colour and `--sl-color-black` is always the page background.
 - Secondary text, such as taglines: `--sl-color-gray-2`.
 - Icon buttons: `--sl-color-gray-2` or `--sl-color-gray-3` at rest, `--sl-color-white` on hover.
 - Emphasis and highlight text: `--sl-color-accent`.
-- Social and inline icon links: `--sl-color-text-accent` (see `SocialIcons.astro`).
+- Accent text that should switch with the theme (red in light, cyan in dark), such as the hero roles, social and
+  inline icon links: `--sl-color-text-accent` (see `RoleScroller.astro`, `SocialIcons.astro`).
 
 ## Typography
 
@@ -57,9 +58,13 @@ colour and `--sl-color-black` is always the page background.
 | --- | --- | --- |
 | All prose, UI and headings | Atkinson Hyperlegible Next (variable) | `--sl-font` |
 | Code, terminal output and technical values | Atkinson Hyperlegible Mono (variable) | `--sl-font-mono` |
+| Japanese text (fallback only) | Noto Sans JP (variable) | Second entry in `--sl-font` |
 
 - Fonts are self-hosted through Fontsource and loaded in `astro.config.mjs`, including the italic variants. Don't add
   Google Fonts links or other font families.
+- Atkinson Hyperlegible has no Japanese glyphs, so Noto Sans JP comes second in `--sl-font` and only renders Japanese
+  characters. Latin text always uses Atkinson. Fontsource subsets the font by `unicode-range`, so the Japanese files
+  only download on pages that contain Japanese. There's no italic version: Japanese doesn't use italics.
 - Use Starlight's size tokens (`--sl-text-base` up to `--sl-text-6xl`). For responsive display text, use `clamp()`
   between two tokens, as in `Hero.astro`.
 - Heading weight is 600. Don't go heavier.
@@ -74,7 +79,7 @@ The mark is a circle containing a code symbol (`</>`), in `#ff3855`.
 | `src/assets/th-logo-light.svg` | Header wordmark in light mode (red mark, black text) |
 | `src/assets/th-logo-dark.svg` | Header wordmark in dark mode (cyan mark, white text) |
 | `src/assets/site-logo.svg` | Standalone mark, for example as an inline logo for freelance work |
-| `public/favicon.svg` | Favicon. Same artwork as `site-logo.svg`. |
+| `public/favicon.svg` | Favicon. Same artwork as `site-logo.svg`, but an embedded `prefers-color-scheme` style turns the mark cyan (`#73deff`) in dark mode to match the dark wordmark. It follows the browser/OS setting, not the site's theme toggle. |
 
 Any new logo variant needs a light and a dark version, or a single colour that has enough contrast on both
 backgrounds.
@@ -112,6 +117,11 @@ is currently duplicated in `work-history.mdx` and `education.mdx`.
 - **Cards.** Use `<Card>` and `<CardGrid>` with a Starlight icon for portfolio links.
 - **Homepage.** Use the `splash` template. The hero shows the themed headshot on the right, scrolling roles from the
   `heroRoles` frontmatter, and a vertical stack of `LinkButton` actions, each with an icon.
+- **Japanese text.** Mark it up with `lang="ja"`, so screen readers switch voice and browsers pick Japanese glyph
+  forms. For vertical text use `writing-mode: vertical-rl`, as in `TankaGenerator.astro`.
+- **Interactive components.** Buttons follow Starlight's primary `LinkButton` (pill shape, `--sl-color-text-accent`
+  background, `--sl-color-black` text). Toggle buttons use `aria-pressed` and an `--sl-color-accent-low` fill when on.
+  Announce async results in a `role="status"` live region.
 - **Component overrides.** Customise Starlight by overriding its components in `astro.config.mjs` → `components`, with
   a comment explaining why. Don't patch `node_modules`. Overrides currently in use: `Pagination` (removed),
   `SocialIcons` (adds ProZ), `Hero` (adds roles), `ThemeSelect` (icon toggle) and `Sidebar` (group headings link

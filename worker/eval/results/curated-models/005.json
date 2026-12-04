@@ -1,0 +1,93 @@
+{
+	"id": 5,
+	"run": "curated-models",
+	"prompt": "The cat watches the goldfish hungrily",
+	"ranAt": "2026-11-10T14:35:14.182Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 8882,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 182,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "水面に",
+				"kana": "みなもに"
+			},
+			{
+				"ja": "揺れる金魚",
+				"kana": "ゆれるきんぎょ"
+			},
+			{
+				"ja": "猫の瞳",
+				"kana": "ねこのひとみ"
+			},
+			{
+				"ja": "静かに狙う",
+				"kana": "しずかにねらう"
+			},
+			{
+				"ja": "指先の先",
+				"kana": "ゆびさきのさき"
+			}
+		],
+		"translation": [
+			"On the water's surface",
+			"Goldfish sway gently",
+			"In the cat's eyes",
+			"Quietly taking aim",
+			"Just beyond the paw"
+		],
+		"note": "The poem captures the tense stillness before the pounce, contrasting the fluid grace of the goldfish with the predator's focused intent."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

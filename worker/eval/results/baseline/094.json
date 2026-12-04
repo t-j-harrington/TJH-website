@@ -1,0 +1,35 @@
+{
+	"id": 94,
+	"prompt": "A daughter brushes the mother's hair gently",
+	"ranAt": "2026-11-10T14:28:37.940Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 33432,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": null,
+	"reasoningChars": 8894,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+		"finishReason": "length",
+		"rawContent": ""
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free length "
+	]
+}

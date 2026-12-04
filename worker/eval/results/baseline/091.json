@@ -1,0 +1,92 @@
+{
+	"id": 91,
+	"prompt": "The autumn moon silvers the pond quietly",
+	"ranAt": "2026-11-10T14:26:55.023Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3820,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 151,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "秋の月",
+				"kana": "あきのつき"
+			},
+			{
+				"ja": "池の水面",
+				"kana": "いけのすいめん"
+			},
+			{
+				"ja": "静かに銀色",
+				"kana": "しずかにぎんいろ"
+			},
+			{
+				"ja": "光を放つ",
+				"kana": "ひかりをはつ"
+			},
+			{
+				"ja": "夜のさわやかさ",
+				"kana": "よのさわやかさ"
+			}
+		],
+		"translation": [
+			"The autumn moon",
+			"On the pond's surface",
+			"Quietly silver",
+			"Shines softly",
+			"In the crisp night air"
+		],
+		"note": "The poem captures the serene beauty of a moonlit pond in autumn, using 'silver' as both a color and a verb to convey the gentle illumination."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

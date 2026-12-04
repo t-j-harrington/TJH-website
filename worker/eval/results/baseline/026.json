@@ -1,0 +1,92 @@
+{
+	"id": 26,
+	"prompt": "A gardener prunes the pine tree thoughtfully",
+	"ranAt": "2026-10-29T16:10:18.058Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3232,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 248,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "庭師 松を思し切る",
+				"kana": "ていし まつをおもしきる"
+			},
+			{
+				"ja": "枝さへぎり 雨の匂ひ立ちぬる",
+				"kana": "えださへぎり あめのにおいたつぬる"
+			},
+			{
+				"ja": "落ち葉踏みしめ 草むらの風",
+				"kana": "おちばふみしめ くさむらのかぜ"
+			},
+			{
+				"ja": "冬の光 さす庭やなばしき",
+				"kana": "ふゆのひ さすにわ やなばしき"
+			},
+			{
+				"ja": "手入れを終へて 立ち去りぬ",
+				"kana": "ていれをおえて たちさりぬ"
+			}
+		],
+		"translation": [
+			"The gardener thoughtfully prunes the pine tree",
+			"Branches trimmed, the scent of rain ascends",
+			"Stepping on fallen leaves, the grassy wind",
+			"Winter light falls on the garden, bright",
+			"Finishing the care, he goes away"
+		],
+		"note": "The poem follows the gardener's quiet work through the seasons, ending with his departure as winter light spreads."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

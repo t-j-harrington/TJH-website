@@ -1,0 +1,92 @@
+{
+	"id": 68,
+	"prompt": "A farmer plants the seedlings hopefully",
+	"ranAt": "2026-11-10T14:21:24.111Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2292,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-super-vl:free",
+	"usage": {
+		"completionTokens": 179,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "田植えの",
+				"kana": "たうえの"
+			},
+			{
+				"ja": "苗を手にし",
+				"kana": "なえをてにし"
+			},
+			{
+				"ja": "希望を",
+				"kana": "きぼうを"
+			},
+			{
+				"ja": "土に埋めれば",
+				"kana": "つちにうめれば"
+			},
+			{
+				"ja": "風に揺れる",
+				"kana": "かぜにゆれる"
+			}
+		],
+		"translation": [
+			"Rice-planting time,",
+			"holding seedlings in my hands,",
+			"hope I sow",
+			"into the dark earth—",
+			"the green sways in the wind."
+		],
+		"note": "The poem pairs the act of planting rice seedlings with the farmer's hope for the coming harvest."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

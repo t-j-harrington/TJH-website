@@ -1,0 +1,93 @@
+{
+	"id": 4,
+	"run": "curated-models",
+	"prompt": "A tired student reads the letter slowly",
+	"ranAt": "2026-11-10T14:35:01.228Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5273,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 173,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "夜更けに",
+				"kana": "よふけに"
+			},
+			{
+				"ja": "手紙ひらき",
+				"kana": "てがみひらき"
+			},
+			{
+				"ja": "一文字",
+				"kana": "いちもじ"
+			},
+			{
+				"ja": "指でなぞりて",
+				"kana": "ゆびでなぞりて"
+			},
+			{
+				"ja": "眠り落ちゆく",
+				"kana": "ねむりおちゆく"
+			}
+		],
+		"translation": [
+			"Deep in the night",
+			"Opening the letter",
+			"One character",
+			"Tracing with a fingertip",
+			"Drifting into sleep"
+		],
+		"note": "The student's exhaustion slows the reading to a tactile rhythm; each traced character becomes a step toward sleep."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

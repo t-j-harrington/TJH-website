@@ -1,0 +1,102 @@
+{
+	"id": 52,
+	"prompt": "A runner crosses the finish line triumphantly",
+	"ranAt": "2026-11-10T14:15:42.282Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1854,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 204,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "ゴールインの瞬間に紅潮する",
+				"kana": "ごおりんのしゅんかんにこうちょうする"
+			},
+			{
+				"ja": "風を切り裂き汗は光る",
+				"kana": "かぜをきりさきあせはひかる"
+			},
+			{
+				"ja": "足音は鼓動と響き合う",
+				"kana": "あしおとはこどうとひびきあう"
+			},
+			{
+				"ja": "疾走の余韻に包まれる",
+				"kana": "しっそうのよわいにくるまれる"
+			},
+			{
+				"ja": "夜は更け星が瞬き始める",
+				"kana": "よるはふけほしがち blinking始める"
+			}
+		],
+		"translation": [
+			"At the finish line, a blush of triumph",
+			"Wind cut through, sweat turned to light",
+			"Footsteps echo the heart’s drum",
+			"Drawn into the echo of the race",
+			"Night deepens, stars begin to blink"
+		],
+		"note": "The runner’s victory is captured in the fleeting glow of sunrise, where breath and motion merge into a luminous moment."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [
+				"b",
+				"l",
+				"i",
+				"n",
+				"k",
+				"i",
+				"n",
+				"g",
+				"始"
+			],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

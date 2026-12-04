@@ -1,0 +1,94 @@
+{
+	"id": 6,
+	"prompt": "A monk sweeps the temple steps quietly",
+	"ranAt": "2026-10-29T16:06:21.132Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2753,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 240,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "僧が階段を掃く",
+				"kana": "そうがかいだんをほうく"
+			},
+			{
+				"ja": "葉が舞う秋の光",
+				"kana": "はがま秋のひかり"
+			},
+			{
+				"ja": "埃の舞い上がる",
+				"kana": "ほこりのまいあがる"
+			},
+			{
+				"ja": "音もなく静かに",
+				"kana": "おともなくしずかに"
+			},
+			{
+				"ja": "風が寺を包む",
+				"kana": "かぜがてらをくむ"
+			}
+		],
+		"translation": [
+			"The monk sweeps the stairs",
+			"Leaves dance in autumn light",
+			"Dust rises in the air",
+			"Silently, without sound",
+			"Wind wraps the temple"
+		],
+		"note": "The poem contrasts the monk's quiet labor with the gentle, inevitable movement of the season."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [
+				"秋"
+			],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 100,
+	"prompt": "A traveller misses the hometown deeply",
+	"ranAt": "2026-11-10T14:30:40.277Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3137,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 224,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "故郷の山",
+				"kana": "こきょうのやま"
+			},
+			{
+				"ja": "旅人の涙",
+				"kana": "たびとのなみだ"
+			},
+			{
+				"ja": "遠くに消え",
+				"kana": "とおくにけえ"
+			},
+			{
+				"ja": "想いが育つ",
+				"kana": "おもいがはぐくむ"
+			},
+			{
+				"ja": "家路を思う",
+				"kana": "いえじをおもう"
+			}
+		],
+		"translation": [
+			"Mountains of my hometown",
+			"Traveller's tears",
+			"Fading into distance",
+			"Feelings that grow deep",
+			"Longing for the way home"
+		],
+		"note": "The poem follows the traveler's quiet ache of distance, using the mountain as a fixed symbol of home."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,94 @@
+{
+	"id": 23,
+	"prompt": "The schoolboy kicks the ball eagerly",
+	"ranAt": "2026-10-29T16:09:57.253Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 16718,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 228,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "学童が球を熱心に蹴る",
+				"kana": "がくどうがボールをねっしんにける"
+			},
+			{
+				"ja": "校庭の風が木々を揺らす",
+				"kana": "こうていのぜんがき々をゆらす"
+			},
+			{
+				"ja": "夕日が影を長く伸ばし",
+				"kana": "ゆうひがかげをながくのばし"
+			},
+			{
+				"ja": "笑顔で走るその姿",
+				"kana": "えがおではしるそのすがた"
+			},
+			{
+				"ja": "青春の鼓動 Hear the beat",
+				"kana": "せいしゅんのこどう"
+			}
+		],
+		"translation": [
+			"The schoolboy kicks the ball with eager heart",
+			"The schoolyard breeze stirs the leaves",
+			"The sunset stretches shadows long",
+			"Running with a smile, his form so bright",
+			"The heartbeat of youth, a lively sound"
+		],
+		"note": "The tanka captures the energy of youth through seasonal imagery like the autumn breeze and sunset, while the final line blends Japanese and English to evoke the universal rhythm of young lives in motion."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [
+				"々"
+			],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

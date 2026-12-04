@@ -1,0 +1,92 @@
+{
+	"id": 16,
+	"prompt": "A traveller climbs the pass wearily",
+	"ranAt": "2026-10-29T16:08:34.520Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1704,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 155,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "旅人は",
+				"kana": "たびびとは"
+			},
+			{
+				"ja": "峠を越えゆく",
+				"kana": "とうげをこゆく"
+			},
+			{
+				"ja": "疲れた足取り",
+				"kana": "つかれたあしおき"
+			},
+			{
+				"ja": "風が吹きぬける",
+				"kana": "かぜがふきぬける"
+			},
+			{
+				"ja": "夕暮れやまと",
+				"kana": "ゆうぐれやまと"
+			}
+		],
+		"translation": [
+			"The traveller",
+			"crosses the mountain pass",
+			"with weary steps",
+			"the wind blows through",
+			"evening settles on the hills"
+		],
+		"note": "The poem follows the traveller's slow ascent, ending with the onset of evening."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 9,
+	"prompt": "The child flies the kite proudly",
+	"ranAt": "2026-10-29T16:06:52.871Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 12542,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 226,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "子供が凧を空へ上げる",
+				"kana": "こどもがたをそらへあげる"
+			},
+			{
+				"ja": "青空に舞い上がる糸",
+				"kana": "あおぞらにまいあがるいと"
+			},
+			{
+				"ja": "ほほ笑む親の顔見て",
+				"kana": "ほほえむおやのかおみて"
+			},
+			{
+				"ja": "風になびく布の音",
+				"kana": "かぜになびくぬののおと"
+			},
+			{
+				"ja": "遠くまで舞い去る凧",
+				"kana": "とおくまでまいさるたこ"
+			}
+		],
+		"translation": [
+			"The child lifts the kite high",
+			"Into the blue sky it soars",
+			"Seeing parent's smiling face",
+			"The cloth flutters in the wind",
+			"The kite flies far away"
+		],
+		"note": "The 5-7-5-7-7 structure follows the child's action, the sky, the parent's smile, the sound of the kite, and its journey upward."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

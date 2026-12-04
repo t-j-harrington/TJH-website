@@ -1,0 +1,33 @@
+{
+	"id": 35,
+	"prompt": "The frog leaps the old pond suddenly",
+	"ranAt": "2026-10-29T16:14:46.675Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1749,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3.5-lightning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"古池や\",\"kana\":\"ふるいけや\"},{\"ja\":\"蛙飛び込む\",\"kana\":\"かわずとびこむ\"},{\"ja\":\"水の音\",\"kana\":\"みずのおと\"},{\"ja\":\"古池や\",\"kana\":\"ふるいけや\"},{\"ja\":\"やまあけにも\",\"kana\":\"やまあけにも\"}],\"translation\":[\"An old pond, / A frog leaps in, / Sound of water, / The old pond, / Even at dawn.\"],\"note\":\"Matsuo Bashō's famous opening, reimagined with a dawn echo to complete the 5‑7‑5‑7‑7 structure.\"}"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3.5-lightning:free stop {\"lines\":[{\"ja\":\"古池や\",\"kana\":\"ふるいけや\"},{\"ja\":\"蛙飛び込む\",\"kana\":\"かわずとびこむ\"},{\"ja\":\"水の音\",\"kana\":\"みずのおと\"},{\"ja\":\"古池や\",\"kana\":\"ふるいけや\"},{\"ja\":\"やまあけにも\",\"kana\":\"やまあけにも\"}],\"translation\":[\"An old pond, / A frog leaps in, / Sound of water, / The old pond, / Even at dawn.\"],\"note\":\"Matsuo Bashō's famous opening, reimagined with a dawn echo to complete the 5‑7‑5‑7‑7 structure.\"}"
+	]
+}

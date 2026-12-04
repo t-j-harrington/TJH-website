@@ -1,0 +1,95 @@
+{
+	"id": 30,
+	"prompt": "A carpenter planes the cedar board smoothly",
+	"ranAt": "2026-10-29T16:12:02.818Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 32473,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 1068,
+		"reasoningTokens": 623
+	},
+	"reasoningChars": 2005,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "杉の板",
+				"kana": "すぎのいた"
+			},
+			{
+				"ja": "鉋引けば",
+				"kana": "かんなひけば"
+			},
+			{
+				"ja": "白肌や",
+				"kana": "しろはだや"
+			},
+			{
+				"ja": "立ち昇る香り",
+				"kana": "たちあがるかおり"
+			},
+			{
+				"ja": "指先に残る",
+				"kana": "ゆびさきにのこる"
+			}
+		],
+		"translation": [
+			"Cedar board",
+			"When the plane is drawn across",
+			"White skin revealed",
+			"Fragrance rises up",
+			"Lingering at my fingertips"
+		],
+		"note": "The poem captures the moment a carpenter's plane reveals the pale, fragrant heart of cedar, the scent and smoothness lingering on the fingers."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed"
+	]
+}

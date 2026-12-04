@@ -1,0 +1,93 @@
+{
+	"id": 11,
+	"run": "curated-models",
+	"prompt": "The sailor rows the boat steadily",
+	"ranAt": "2026-11-10T14:36:26.962Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5246,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 182,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "櫓を漕ぐ",
+				"kana": "ろをこぐ"
+			},
+			{
+				"ja": "静かな波の",
+				"kana": "しずかななみの"
+			},
+			{
+				"ja": "リズムに乗り",
+				"kana": "りずむにのり"
+			},
+			{
+				"ja": "遠い岬へ",
+				"kana": "とおいみさきへ"
+			},
+			{
+				"ja": "船は進む",
+				"kana": "ふねはすすむ"
+			}
+		],
+		"translation": [
+			"Rowing the sculling oar",
+			"On the quiet waves'",
+			"Steady rhythm",
+			"Toward the distant cape",
+			"The boat advances"
+		],
+		"note": "The poem captures the meditative, repetitive motion of sculling (ro) and the boat's quiet progress toward a far headland."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

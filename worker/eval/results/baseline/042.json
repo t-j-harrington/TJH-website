@@ -1,0 +1,200 @@
+{
+	"id": 42,
+	"prompt": "A swallow builds the nest busily",
+	"ranAt": "2026-10-29T16:16:59.523Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 7721,
+	"ok": true,
+	"failureReason": null,
+	"model": "poolside/laguna-s-2.1:free",
+	"usage": {
+		"completionTokens": 250,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "泥棒の巣を積む",
+				"kana": "dorobounoesanokizun"
+			},
+			{
+				"ja": "小川に影を長くして",
+				"kana": "ogawani kagewoolongushite"
+			},
+			{
+				"ja": "草葎の間に",
+				"kana": "kuzunomitanoaida"
+			},
+			{
+				"ja": "忙しくつむぐ姿",
+				"kana": "isogashikutsumugu sugata"
+			},
+			{
+				"ja": "春の息吹を運ぶ",
+				"kana": "harunoiikabinwo hakobu"
+			}
+		],
+		"translation": [
+			"Carrying mud like a thief's treasure,",
+			"casting long shadows on the stream,",
+			"between the thatched roof boards,",
+			"busy beak weaving the nest,",
+			"carrying spring's gentle breath."
+		],
+		"note": "The swallow's mud-gathering is likened to a thief's stealthy act, while the nest built among the thatched roof echoes the season of spring."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 0,
+			"nonKana": [
+				"d",
+				"o",
+				"r",
+				"o",
+				"b",
+				"o",
+				"u",
+				"n",
+				"o",
+				"e",
+				"s",
+				"a",
+				"n",
+				"o",
+				"k",
+				"i",
+				"z",
+				"u",
+				"n"
+			],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 0,
+			"nonKana": [
+				"o",
+				"g",
+				"a",
+				"w",
+				"a",
+				"n",
+				"i",
+				"k",
+				"a",
+				"g",
+				"e",
+				"w",
+				"o",
+				"o",
+				"l",
+				"o",
+				"n",
+				"g",
+				"u",
+				"s",
+				"h",
+				"i",
+				"t",
+				"e"
+			],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 0,
+			"nonKana": [
+				"k",
+				"u",
+				"z",
+				"u",
+				"n",
+				"o",
+				"m",
+				"i",
+				"t",
+				"a",
+				"n",
+				"o",
+				"a",
+				"i",
+				"d",
+				"a"
+			],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 0,
+			"nonKana": [
+				"i",
+				"s",
+				"o",
+				"g",
+				"a",
+				"s",
+				"h",
+				"i",
+				"k",
+				"u",
+				"t",
+				"s",
+				"u",
+				"m",
+				"u",
+				"g",
+				"u",
+				"s",
+				"u",
+				"g",
+				"a",
+				"t",
+				"a"
+			],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 0,
+			"nonKana": [
+				"h",
+				"a",
+				"r",
+				"u",
+				"n",
+				"o",
+				"i",
+				"i",
+				"k",
+				"a",
+				"b",
+				"i",
+				"n",
+				"w",
+				"o",
+				"h",
+				"a",
+				"k",
+				"o",
+				"b",
+				"u"
+			],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

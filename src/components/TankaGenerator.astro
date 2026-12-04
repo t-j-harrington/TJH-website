@@ -1,0 +1,720 @@
+---
+// Interactive tanka generator for the Projects section. Sends the reader's prompt to the tanka-proxy Worker (worker/),
+// which calls a free model on OpenRouter, then checks each line's mora count itself (src/lib/mora.ts) rather than
+// trusting the model.
+
+// Override with PUBLIC_TANKA_API_URL, for example to point a local build at the deployed Worker.
+const endpoint =
+	import.meta.env.PUBLIC_TANKA_API_URL ??
+	(import.meta.env.DEV ? 'http://localhost:8787/tanka' : 'https://tanka-api.tjharrington.co.uk/tanka');
+---
+
+<tanka-generator data-endpoint={endpoint} class="not-content">
+	<form>
+		<label for="tanka-prompt">What should the poem be about?</label>
+		<div class="input-row">
+			<input
+				id="tanka-prompt"
+				name="prompt"
+				type="text"
+				maxlength="200"
+				required
+				autocomplete="off"
+				placeholder="For example, the last train home in November"
+				aria-describedby="tanka-disclaimer"
+			/>
+			<button type="submit" class="generate">Generate</button>
+		</div>
+		<p id="tanka-disclaimer" class="disclaimer">
+			Written by free open models via OpenRouter. Model providers may use prompts for training, so please don't
+			enter personal information.
+		</p>
+	</form>
+
+	<p class="status" role="status" aria-live="polite"></p>
+
+	<div class="progress" hidden>
+		<div class="progress-header">
+			<!-- Hidden from screen readers, which hear the phase changes and final time through the status message instead. -->
+			<span class="elapsed" aria-hidden="true">0:00</span>
+			<button type="button" class="cancel">Cancel</button>
+		</div>
+		<ol class="steps">
+			<li data-step="send">Sending your prompt</li>
+			<li data-step="model">Waiting for a free model</li>
+			<li data-step="think" hidden>Thinking</li>
+			<li data-step="write">Writing the poem</li>
+			<li data-step="translate">Translating</li>
+			<li data-step="check">Checking the mora</li>
+		</ol>
+		<details class="reasoning" hidden>
+			<summary>Watch the model think</summary>
+			<pre class="reasoning-text"></pre>
+		</details>
+	</div>
+
+	<div class="result" hidden>
+		<div class="view-controls" role="group" aria-label="Display options">
+			<button type="button" class="toggle" data-toggle="vertical" aria-pressed="true">Vertical</button>
+			<button type="button" class="toggle" data-toggle="reading" aria-pressed="false">Show reading</button>
+		</div>
+		<ol class="tanka" lang="ja" data-vertical data-reading="false"></ol>
+		<p class="summary"></p>
+		<ol class="translation" lang="en"></ol>
+		<p class="note"></p>
+		<p class="model"></p>
+	</div>
+
+	<noscript><p class="disclaimer">The generator needs JavaScript.</p></noscript>
+</tanka-generator>
+
+<script>
+	import { countMora, nonKanaCharacters, TANKA_PATTERN } from '../lib/mora.ts';
+
+	interface Tanka {
+		lines: { ja: string; kana: string }[];
+		translation: string[];
+		note?: string;
+	}
+	interface Usage {
+		completionTokens: number;
+		reasoningTokens: number;
+	}
+	type ApiResponse =
+		| { ok: true; tanka: Tanka; model: string | null; usage: Usage | null }
+		| { ok: false; reason: string; message: string };
+	// See StreamEvent in worker/src/index.ts.
+	type StreamEvent =
+		| { type: 'model'; model: string }
+		| { type: 'progress'; phase: 'thinking' | 'writing' | 'translating'; reasoning: string; linesWritten: number }
+		| { type: 'result'; result: ApiResponse };
+	type Step = 'send' | 'model' | 'think' | 'write' | 'translate' | 'check';
+	type StepState = 'active' | 'done' | 'failed';
+
+	// Longer than the Worker's 2-minute upstream timeout, so the Worker's own message normally wins.
+	const CLIENT_TIMEOUT_MS = 130_000;
+	const FALLBACK = 'Something went wrong reaching the generator. Try again later, or read on to see how it works.';
+
+	function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text = ''): HTMLElementTagNameMap[K] {
+		const node = document.createElement(tag);
+		node.className = className;
+		node.textContent = text;
+		return node;
+	}
+
+	/** Milliseconds as m:ss. */
+	function clock(ms: number): string {
+		const seconds = Math.floor(ms / 1000);
+		return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+	}
+
+	/** Badge comparing the counted mora with the target, e.g. "5 ✓" or "6/5". */
+	function moraBadge(kana: string, target: number): { badge: HTMLElement; matches: boolean } {
+		const count = countMora(kana);
+		const stray = nonKanaCharacters(kana);
+		const badge = el('span', 'mora');
+		badge.lang = 'en';
+		if (stray.length) {
+			badge.textContent = `${count}?/${target}`;
+			badge.classList.add('unsure');
+			badge.title = `The reading contains ${stray.join(' ')}, which isn't kana, so this count is unreliable.`;
+			badge.setAttribute('aria-label', `${count} mora counted, target ${target}, but the reading isn't all kana`);
+			return { badge, matches: false };
+		}
+		const matches = count === target;
+		badge.textContent = matches ? `${count} ✓` : `${count}/${target}`;
+		badge.classList.add(matches ? 'hit' : 'miss');
+		badge.setAttribute('aria-label', matches ? `${count} mora, on target` : `${count} mora, target ${target}`);
+		return { badge, matches };
+	}
+
+	class TankaGenerator extends HTMLElement {
+		form = this.querySelector('form')!;
+		input = this.querySelector('input')!;
+		submit = this.querySelector<HTMLButtonElement>('.generate')!;
+		status = this.querySelector<HTMLElement>('.status')!;
+		progress = this.querySelector<HTMLElement>('.progress')!;
+		elapsed = this.querySelector<HTMLElement>('.elapsed')!;
+		cancel = this.querySelector<HTMLButtonElement>('.cancel')!;
+		reasoning = this.querySelector<HTMLDetailsElement>('.reasoning')!;
+		reasoningText = this.querySelector<HTMLElement>('.reasoning-text')!;
+		result = this.querySelector<HTMLElement>('.result')!;
+		poem = this.querySelector<HTMLOListElement>('.tanka')!;
+
+		controller: AbortController | null = null;
+		timer: ReturnType<typeof setInterval> | undefined;
+		startedAt = 0;
+		thinkingStartedAt = 0;
+		reasoningChars = 0;
+		phase = '';
+
+		constructor() {
+			super();
+			// Remember each step's starting label, since progress rewrites them.
+			this.querySelectorAll<HTMLElement>('[data-step]').forEach((li) => (li.dataset.label = li.textContent ?? ''));
+			this.form.addEventListener('submit', (event) => {
+				event.preventDefault();
+				void this.generate();
+			});
+			this.cancel.addEventListener('click', () => this.controller?.abort());
+			this.querySelectorAll<HTMLButtonElement>('.toggle').forEach((button) =>
+				button.addEventListener('click', () => this.toggle(button)),
+			);
+		}
+
+		toggle(button: HTMLButtonElement): void {
+			const on = button.getAttribute('aria-pressed') !== 'true';
+			button.setAttribute('aria-pressed', String(on));
+			if (button.dataset.toggle === 'vertical') this.poem.toggleAttribute('data-vertical', on);
+			else this.poem.dataset.reading = String(on);
+		}
+
+		setBusy(busy: boolean): void {
+			this.submit.disabled = busy;
+			this.submit.textContent = busy ? 'Writing…' : 'Generate';
+			this.setAttribute('aria-busy', String(busy));
+		}
+
+		showMessage(message: string, isError = false): void {
+			this.status.textContent = message;
+			this.status.classList.toggle('error', isError);
+			if (isError) {
+				const link = el('a', '', 'How it works');
+				link.href = '#how-it-works';
+				this.status.append(' ', link);
+			}
+		}
+
+		step(name: Step): HTMLElement {
+			return this.querySelector<HTMLElement>(`[data-step="${name}"]`)!;
+		}
+
+		setStep(name: Step, state: StepState, label?: string): void {
+			const li = this.step(name);
+			li.hidden = false;
+			li.dataset.state = state;
+			if (label) li.textContent = label;
+			if (state === 'active') li.setAttribute('aria-current', 'step');
+			else li.removeAttribute('aria-current');
+		}
+
+		/** Marks every step up to (not including) `name` as done, so skipped-over steps don't look stuck. */
+		completeStepsBefore(name: Step): void {
+			for (const li of this.querySelectorAll<HTMLElement>('[data-step]')) {
+				if (li.dataset.step === name) return;
+				if (!li.hidden && li.dataset.state !== 'done') this.setStep(li.dataset.step as Step, 'done');
+			}
+		}
+
+		startProgress(): void {
+			this.querySelectorAll<HTMLElement>('[data-step]').forEach((li) => {
+				li.textContent = li.dataset.label ?? '';
+				li.removeAttribute('data-state');
+				li.removeAttribute('aria-current');
+			});
+			this.step('think').hidden = true;
+			this.reasoning.hidden = true;
+			this.reasoning.open = false;
+			this.reasoningText.textContent = '';
+			this.reasoningChars = 0;
+			this.phase = '';
+			this.result.hidden = true;
+			this.progress.hidden = false;
+			this.cancel.hidden = false;
+			this.startedAt = performance.now();
+			const tick = () => (this.elapsed.textContent = clock(performance.now() - this.startedAt));
+			tick();
+			this.timer = setInterval(tick, 1000);
+			this.setStep('send', 'active');
+		}
+
+		stopProgress(outcome: 'done' | 'failed'): string {
+			clearInterval(this.timer);
+			this.cancel.hidden = true;
+			const took = clock(performance.now() - this.startedAt);
+			this.elapsed.textContent = outcome === 'done' ? `Finished in ${took}` : `Stopped after ${took}`;
+			if (outcome === 'failed') {
+				this.querySelectorAll<HTMLElement>('[data-state="active"]').forEach((li) =>
+					this.setStep(li.dataset.step as Step, 'failed'),
+				);
+			}
+			return took;
+		}
+
+		onEvent(event: StreamEvent): void {
+			if (event.type === 'model') {
+				this.setStep('model', 'done', `Model: ${event.model}`);
+				this.showMessage(`Writing a tanka with ${event.model}…`);
+				return;
+			}
+			if (event.type !== 'progress') return;
+
+			if (event.reasoning) {
+				this.reasoning.hidden = false;
+				this.reasoningText.append(event.reasoning);
+				this.reasoningChars += event.reasoning.length;
+				if (this.reasoning.open) this.reasoningText.scrollTop = this.reasoningText.scrollHeight;
+			}
+
+			const newPhase = event.phase !== this.phase;
+			if (event.phase === 'thinking') {
+				if (newPhase) this.thinkingStartedAt = performance.now();
+				this.completeStepsBefore('think');
+				this.setStep('think', 'active', `Thinking (${this.reasoningChars.toLocaleString()} characters so far)`);
+			} else {
+				if (!this.step('think').hidden && this.step('think').dataset.state === 'active') {
+					const thought = clock(performance.now() - this.thinkingStartedAt);
+					this.setStep('think', 'done', `Thought for ${thought} (${this.reasoningChars.toLocaleString()} characters)`);
+				}
+				if (event.phase === 'writing') {
+					this.completeStepsBefore('write');
+					this.setStep('write', 'active', `Writing line ${Math.min(event.linesWritten + 1, 5)} of 5`);
+				} else {
+					this.completeStepsBefore('translate');
+					this.setStep('write', 'done', 'Wrote 5 lines');
+					this.setStep('translate', 'active');
+				}
+			}
+			if (newPhase) {
+				this.phase = event.phase;
+				const announcements = { thinking: 'The model is thinking…', writing: 'Writing the poem…', translating: 'Translating…' };
+				this.showMessage(announcements[event.phase]);
+			}
+		}
+
+		/** Reads the Worker's newline-delimited events, handling progress as it arrives. Returns the final result. */
+		async readStream(body: ReadableStream<Uint8Array>): Promise<ApiResponse | null> {
+			const reader = body.pipeThrough(new TextDecoderStream()).getReader();
+			let buffer = '';
+			while (true) {
+				const { value, done } = await reader.read();
+				if (done) return null;
+				buffer += value;
+				let newline: number;
+				while ((newline = buffer.indexOf('\n')) !== -1) {
+					const line = buffer.slice(0, newline).trim();
+					buffer = buffer.slice(newline + 1);
+					if (!line) continue;
+					const event = JSON.parse(line) as StreamEvent;
+					if (event.type === 'result') return event.result;
+					this.onEvent(event);
+				}
+			}
+		}
+
+		async generate(): Promise<void> {
+			const prompt = this.input.value.trim();
+			if (!prompt) {
+				this.showMessage('Type a few words for the poem to be about.', true);
+				this.input.focus();
+				return;
+			}
+
+			this.setBusy(true);
+			this.startProgress();
+			this.showMessage('Writing a tanka. Free models can take a minute or two…');
+			this.controller = new AbortController();
+
+			let response: ApiResponse;
+			try {
+				const res = await fetch(this.dataset.endpoint!, {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json' },
+					body: JSON.stringify({ prompt }),
+					signal: AbortSignal.any([this.controller.signal, AbortSignal.timeout(CLIENT_TIMEOUT_MS)]),
+				});
+				this.setStep('send', 'done');
+				this.setStep('model', 'active');
+				// Errors before the model starts (bad input, rate limits, busy) come back as plain JSON.
+				const streamed = res.body && res.headers.get('Content-Type')?.includes('ndjson');
+				response = (streamed ? await this.readStream(res.body!) : await res.json()) ?? {
+					ok: false,
+					reason: 'network',
+					message: FALLBACK,
+				};
+			} catch {
+				response = this.controller.signal.aborted
+					? { ok: false, reason: 'cancelled', message: 'Cancelled. Generate again whenever you’re ready.' }
+					: { ok: false, reason: 'network', message: FALLBACK };
+			} finally {
+				this.setBusy(false);
+			}
+			this.controller = null;
+
+			if (!response.ok) {
+				this.stopProgress('failed');
+				this.showMessage(response.message || FALLBACK, response.reason !== 'cancelled');
+				return;
+			}
+			this.completeStepsBefore('check');
+			this.setStep('check', 'active');
+			const took = this.stopProgress('done');
+			this.render(response.tanka, response.model, response.usage, took);
+			this.setStep('check', 'done');
+		}
+
+		render(tanka: Tanka, model: string | null, usage: Usage | null, took: string): void {
+			let hits = 0;
+			this.poem.replaceChildren(
+				...tanka.lines.map(({ ja, kana }, i) => {
+					const { badge, matches } = moraBadge(kana, TANKA_PATTERN[i]);
+					if (matches) hits++;
+					const item = el('li', 'line');
+					item.append(el('span', 'ja', ja), el('span', 'kana', kana), badge);
+					return item;
+				}),
+			);
+
+			const summary = `${hits} of 5 lines match the 5-7-5-7-7 pattern, counted from the kana reading.`;
+			this.querySelector('.summary')!.textContent = summary;
+			this.querySelector('.translation')!.replaceChildren(...tanka.translation.map((line) => el('li', '', line)));
+			this.querySelector('.note')!.textContent = tanka.note ?? '';
+
+			const details = [model && `Model: ${model}`, `took ${took}`];
+			if (usage) {
+				const tokens = `${usage.completionTokens.toLocaleString()} tokens`;
+				details.push(usage.reasoningTokens ? `${tokens}, ${usage.reasoningTokens.toLocaleString()} of them thinking` : tokens);
+			}
+			this.querySelector('.model')!.textContent = details.filter(Boolean).join(' · ');
+
+			this.result.hidden = false;
+			this.showMessage(`Tanka ready after ${took}. ${summary}`);
+		}
+	}
+	customElements.define('tanka-generator', TankaGenerator);
+</script>
+
+<style>
+	tanka-generator {
+		display: block;
+		margin-block: 2rem;
+		padding: 1.25rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.75rem;
+	}
+
+	label {
+		display: block;
+		font-weight: 600;
+		color: var(--sl-color-white);
+		margin-block-end: 0.5rem;
+	}
+
+	.input-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+	}
+
+	input {
+		flex: 1 1 16rem;
+		min-width: 0;
+		padding: 0.5rem 0.875rem;
+		font: inherit;
+		color: var(--sl-color-white);
+		background: var(--sl-color-black);
+		border: 1px solid var(--sl-color-gray-4);
+		border-radius: 0.5rem;
+	}
+
+	input::placeholder {
+		color: var(--sl-color-gray-3);
+	}
+
+	/* Matches Starlight's primary LinkButton. */
+	.generate {
+		padding: 0.5rem 1.25rem;
+		font: inherit;
+		color: var(--sl-color-black);
+		background: var(--sl-color-text-accent);
+		border: 1px solid var(--sl-color-text-accent);
+		border-radius: 999rem;
+		cursor: pointer;
+	}
+
+	.generate:disabled {
+		cursor: progress;
+		opacity: 0.7;
+	}
+
+	.disclaimer,
+	.summary,
+	.model {
+		margin-block: 0.75rem 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+
+	.status {
+		margin-block: 1rem 0;
+		color: var(--sl-color-gray-2);
+	}
+
+	.status:empty {
+		display: none;
+	}
+
+	.status.error {
+		color: var(--sl-color-white);
+		padding: 0.75rem 1rem;
+		border-inline-start: 0.25rem solid var(--sl-color-accent);
+		background: var(--sl-color-accent-low);
+	}
+
+	.status :global(a) {
+		color: var(--sl-color-text-accent);
+	}
+
+	.progress {
+		margin-block-start: 1rem;
+		padding: 0.875rem 1rem;
+		border-radius: 0.5rem;
+		background: var(--sl-color-gray-6);
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+
+	.progress-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-block-end: 0.5rem;
+	}
+
+	.elapsed {
+		font-family: var(--sl-font-mono);
+		font-variant-numeric: tabular-nums;
+		color: var(--sl-color-white);
+	}
+
+	.cancel {
+		padding: 0.125rem 0.75rem;
+		font: inherit;
+		color: var(--sl-color-gray-2);
+		background: transparent;
+		border: 1px solid var(--sl-color-gray-4);
+		border-radius: 999rem;
+		cursor: pointer;
+	}
+
+	.cancel:hover {
+		color: var(--sl-color-white);
+	}
+
+	.steps {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.steps li {
+		display: flex;
+		gap: 0.5rem;
+		padding-block: 0.125rem;
+		color: var(--sl-color-gray-3);
+		overflow-wrap: anywhere;
+	}
+
+	/* Text alternatives after the slash, for browsers that read generated content aloud. */
+	.steps li::before {
+		content: '○' / '';
+		flex: none;
+		inline-size: 1em;
+		text-align: center;
+	}
+
+	.steps li[data-state='active'] {
+		color: var(--sl-color-white);
+	}
+
+	.steps li[data-state='active']::before {
+		content: '●' / 'In progress: ';
+		color: var(--sl-color-text-accent);
+	}
+
+	.steps li[data-state='done'] {
+		color: var(--sl-color-gray-2);
+	}
+
+	.steps li[data-state='done']::before {
+		content: '✓' / 'Done: ';
+	}
+
+	.steps li[data-state='failed']::before {
+		content: '✕' / 'Stopped: ';
+		color: var(--sl-color-text-accent);
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.steps li[data-state='active']::before {
+			animation: pulse 1.2s cubic-bezier(0.65, 0, 0.35, 1) infinite alternate;
+		}
+	}
+
+	@keyframes pulse {
+		to {
+			opacity: 0.3;
+		}
+	}
+
+	.reasoning {
+		margin-block-start: 0.5rem;
+	}
+
+	.reasoning summary {
+		cursor: pointer;
+		color: var(--sl-color-gray-2);
+	}
+
+	.reasoning-text {
+		max-block-size: 14rem;
+		overflow: auto;
+		margin: 0.5rem 0 0;
+		padding: 0.75rem;
+		white-space: pre-wrap;
+		font-family: var(--sl-font-mono);
+		font-size: var(--sl-text-xs);
+		line-height: 1.6;
+		color: var(--sl-color-gray-2);
+		background: var(--sl-color-black);
+		border-radius: 0.375rem;
+	}
+
+	.result {
+		margin-block-start: 1.5rem;
+	}
+
+	.view-controls {
+		display: flex;
+		gap: 0.5rem;
+		margin-block-end: 1.25rem;
+	}
+
+	.toggle {
+		padding: 0.25rem 0.875rem;
+		font: inherit;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+		background: transparent;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 999rem;
+		cursor: pointer;
+	}
+
+	.toggle:hover {
+		color: var(--sl-color-white);
+	}
+
+	.toggle[aria-pressed='true'] {
+		color: var(--sl-color-white);
+		border-color: var(--sl-color-text-accent);
+		background: var(--sl-color-accent-low);
+	}
+
+	.tanka {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		font-size: var(--sl-text-xl);
+		line-height: 1.8;
+		color: var(--sl-color-white);
+	}
+
+	/* Elements created by the script don't get this component's scoping attribute, hence :global inside .tanka. */
+	.tanka :global(.line) {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0 0.75rem;
+	}
+
+	.tanka :global(.kana) {
+		display: none;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+
+	.tanka[data-reading='true'] :global(.kana) {
+		display: inline;
+	}
+
+	/* Traditional layout: columns read top to bottom, right to left. In vertical-rl the block axis runs right to left,
+	   so flex-direction: column lays lines (and, within a line, the text and its reading) out as side-by-side columns.
+	   Physical properties below are deliberate: they describe the on-screen box, not the text flow. */
+	.tanka[data-vertical] {
+		writing-mode: vertical-rl;
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+		width: fit-content;
+		max-width: 100%;
+		margin: 0 auto;
+		/* Room for the badges, which are wider than a column, so the scroll container doesn't clip them. */
+		padding: 0 1rem;
+		overflow-x: auto;
+		letter-spacing: 0.1em;
+	}
+
+	.tanka[data-vertical] :global(.line) {
+		position: relative;
+		flex-direction: column;
+		flex-wrap: nowrap;
+		align-items: start;
+		gap: 0.25rem;
+		padding-bottom: 2.25rem;
+	}
+
+	.tanka[data-vertical] :global(.kana) {
+		letter-spacing: 0;
+		line-height: 1.4;
+	}
+
+	/* Badge sits under its column. */
+	.tanka[data-vertical] :global(.mora) {
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+	}
+
+	.tanka :global(.mora) {
+		display: inline-block;
+		writing-mode: horizontal-tb;
+		padding: 0 0.375rem;
+		font-family: var(--sl-font-mono);
+		font-size: var(--sl-text-xs);
+		line-height: 1.6;
+		letter-spacing: 0;
+		white-space: nowrap;
+		border-radius: 0.25rem;
+		border: 1px solid currentColor;
+	}
+
+	.tanka :global(.mora.hit) {
+		color: var(--sl-color-gray-3);
+	}
+
+	.tanka :global(.mora.miss),
+	.tanka :global(.mora.unsure) {
+		color: var(--sl-color-text-accent);
+	}
+
+	.translation {
+		margin-block: 1.25rem 0;
+		padding: 0;
+		list-style: none;
+		font-style: italic;
+		color: var(--sl-color-gray-2);
+	}
+
+	.note {
+		margin-block: 0.75rem 0;
+		color: var(--sl-color-gray-2);
+	}
+
+	.note:empty,
+	.model:empty {
+		display: none;
+	}
+</style>

@@ -1,0 +1,95 @@
+{
+	"id": 46,
+	"prompt": "An actor removes the mask slowly",
+	"ranAt": "2026-10-29T16:17:45.244Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3605,
+	"ok": true,
+	"failureReason": null,
+	"model": "poolside/laguna-s-2.1:free",
+	"usage": {
+		"completionTokens": 99,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "仮面",
+				"kana": "かめん"
+			},
+			{
+				"ja": "ゆっくりと",
+				"kana": "ゆっくりと"
+			},
+			{
+				"ja": "外",
+				"kana": "はず"
+			},
+			{
+				"ja": "する",
+				"kana": "する"
+			},
+			{
+				"ja": "その",
+				"kana": "その"
+			}
+		],
+		"translation": [
+			"The mask",
+			"is slowly",
+			"removed",
+			"from",
+			"his"
+		],
+		"note": "The image of a mask being removed reveals the actor's true self beneath."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 3,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 2,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 2,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 2,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed"
+	]
+}

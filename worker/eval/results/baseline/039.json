@@ -1,0 +1,92 @@
+{
+	"id": 39,
+	"prompt": "The sun melts the icicles gradually",
+	"ranAt": "2026-10-29T16:16:30.512Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4623,
+	"ok": true,
+	"failureReason": null,
+	"model": "xingchen-agi/xing4.0-29b-a4b:free",
+	"usage": {
+		"completionTokens": 222,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "春の陽だまり",
+				"kana": "はるのひだまり"
+			},
+			{
+				"ja": "溶ける鈴の緒",
+				"kana": "おとすつらのはし"
+			},
+			{
+				"ja": "ゆっくりと揺れて",
+				"kana": "ゆっくりとおどる"
+			},
+			{
+				"ja": "雪吊りの縄",
+				"kana": "ゆきつるりのなわ"
+			},
+			{
+				"ja": "白き首輪解けてゆく",
+				"kana": "しらかみくびいんほどけてゆく"
+			}
+		],
+		"translation": [
+			"Spring sunlight in a hammock",
+			"The rung of the bell slowly unties",
+			"Shivering gently, swaying slowly",
+			"The rope of snow-ropes loosens",
+			"The white collar collar releases"
+		],
+		"note": "The 'tsuruba no hashi' (icicles hanging like a bell chain) evokes a delicate winter sound as they melt under spring sun, while 'shirokumi' (white collar) alludes to both snow-ropes and a winter neckband."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

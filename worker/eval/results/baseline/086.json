@@ -1,0 +1,33 @@
+{
+	"id": 86,
+	"prompt": "A widower sets the table alone",
+	"ranAt": "2026-11-10T14:25:54.034Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2644,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"寂しい鉢\",\"kana\":\"さびしいはし\",\"translation\":\"Empty plates sit in silence\",\"note\":\"The loneliness of a single setting\"},{\"ja\":\"一人で座る\",\"kana\":\"ひとりですわる\",\"translation\":\"He dines alone beneath the quiet sky\",\"note\":\"A solitary figure at the table\"},{\"ja\":\"影が揺れる\",\"kana\":\"かげがゆれる\",\"translation\":\"Shadows sway with the candle's breath\",\"note\":\"The flicker of light on empty chairs\"},{\"ja\":\"冷める食べ物\",\"kana\":\"ひやまるたべもの\",\"translation\":\"The meal grows cold in his hands\",\"note\":\"Food cooling as time passe"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free stop {\"lines\":[{\"ja\":\"寂しい鉢\",\"kana\":\"さびしいはし\",\"translation\":\"Empty plates sit in silence\",\"note\":\"The loneliness of a single setting\"},{\"ja\":\"一人で座る\",\"kana\":\"ひとりですわる\",\"translation\":\"He dines alone beneath the quiet sky\",\"note\":\"A solitary figure at the table\"},{\"ja\":\"影が揺れる\",\"kana\":\"かげがゆれる\",\"translation\":\"Shadows sway with the candle's breath\",\"note\":\"The flicker of light on empty chairs\"},{\"ja\":\"冷める食べ物\",\"kana\":\"ひやまるたべもの\",\"translation\":\"The meal grows cold in his hands\",\"note\":\"Food cooling as time passe"
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"id": 51,
+	"prompt": "The bell marks the evening hour solemnly",
+	"ranAt": "2026-10-29T16:18:21.347Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2622,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3.5-content-safety:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3.5-content-safety:free",
+		"finishReason": "stop",
+		"rawContent": "User Safety: safe"
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output nvidia/nemotron-3.5-content-safety:free stop User Safety: safe"
+	]
+}

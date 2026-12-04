@@ -1,0 +1,92 @@
+{
+	"id": 62,
+	"prompt": "A fisherman casts the line hopefully",
+	"ranAt": "2026-11-10T14:19:35.014Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 12583,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 183,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "糸垂れて",
+				"kana": "いとたれて"
+			},
+			{
+				"ja": "水面揺らす",
+				"kana": "みなもゆらす"
+			},
+			{
+				"ja": "春の風",
+				"kana": "はるのかぜ"
+			},
+			{
+				"ja": "待つ心",
+				"kana": "まつこころ"
+			},
+			{
+				"ja": "波に託す",
+				"kana": "なみにたくす"
+			}
+		],
+		"translation": [
+			"The line drops down",
+			"Rippling the water's face",
+			"With the spring wind blowing",
+			"A heart that waits in hope",
+			"Entrusts its wish to the waves"
+		],
+		"note": "The poem captures the quiet anticipation of a fisherman in spring, where the act of casting becomes a meditation on patience and surrender to nature."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,31 @@
+{
+	"id": 31,
+	"prompt": "The deer drinks the stream water nervously",
+	"ranAt": "2026-10-29T16:14:06.918Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 120009,
+	"ok": false,
+	"failureReason": "timeout",
+	"model": null,
+	"usage": null,
+	"reasoningChars": 2737,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"upstream stream failed nvidia/nemotron-3-ultra-550b-a55b:free TimeoutError: The operation was aborted due to timeout"
+	]
+}

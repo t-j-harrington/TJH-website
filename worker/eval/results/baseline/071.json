@@ -1,0 +1,92 @@
+{
+	"id": 71,
+	"prompt": "The cherry tree drops the petals quietly",
+	"ranAt": "2026-11-10T14:22:03.825Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3957,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 157,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "桜の花びらが静かに散る",
+				"kana": "さくらのはなびらがしずかにちる"
+			},
+			{
+				"ja": "春のそよ風にも揺らされ",
+				"kana": "はるのそよかぜにもゆるされ"
+			},
+			{
+				"ja": "一枚ずつ",
+				"kana": "いちまいずつ"
+			},
+			{
+				"ja": "舞い落ちて",
+				"kana": "まいおちて"
+			},
+			{
+				"ja": "夜の静けさに溶けていく",
+				"kana": "よるのしずけさにとかけていく"
+			}
+		],
+		"translation": [
+			"Petals drift down softly from the cherry tree",
+			"Breezy spring air carries them away",
+			"One by one",
+			"They fall, dancing",
+			"Into the night’s quiet embrace"
+		],
+		"note": "The gentle falling of cherry blossoms mirrors the quiet transition from day to night."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 44,
+	"prompt": "A soldier writes the letter hurriedly",
+	"ranAt": "2026-10-29T16:17:30.130Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4767,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 221,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "急ぎで手紙を書く兵士",
+				"kana": "はやぎでてがみをかくへいし"
+			},
+			{
+				"ja": "墨の香りが戦場の風",
+				"kana": "すみのかおりがせんじょうのかぜ"
+			},
+			{
+				"ja": "心の奥に故郷の月",
+				"kana": "こころのおくにふるさとのつき"
+			},
+			{
+				"ja": "言葉の重さを抜きながら",
+				"kana": "ことばのおさをぬきながら"
+			},
+			{
+				"ja": "切なげに封を閉める",
+				"kana": "かなげにふうをとじる"
+			}
+		],
+		"translation": [
+			"The soldier writes the letter in haste",
+			"The ink's scent drifts on the battlefield wind",
+			"Deep in his heart, the moon of his homeland",
+			"Weighing each word as he writes",
+			"He sadly seals the envelope"
+		],
+		"note": "The poem contrasts the urgency of war with the quiet intimacy of writing home, using the scent of ink and the image of the homeland's moon to evoke longing."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

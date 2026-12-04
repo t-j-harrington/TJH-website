@@ -5,6 +5,6 @@ banner:
   content: |
     This site is under construction.
     
-    Check back over the course of Q3 2026 as I update it.
+    Check back over the course of Q4 2026 as I update it.
 ---
 Examples of work done at Anaplan with detail.

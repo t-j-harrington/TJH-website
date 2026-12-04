@@ -1,0 +1,92 @@
+{
+	"id": 14,
+	"prompt": "A heron spears the fish swiftly",
+	"ranAt": "2026-10-29T16:07:36.958Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5119,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 254,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "白鷺が魚を素早く突く",
+				"kana": "しろさぎがさかなをすばやくつく"
+			},
+			{
+				"ja": "静かな水面に波紋が広がる",
+				"kana": "しずかなすいめんにはまんがひろがる"
+			},
+			{
+				"ja": "一瞬の息吹で命が移る",
+				"kana": "いっしゅんのいぶきでいのちがうつる"
+			},
+			{
+				"ja": "夏の陽射しに鳥の羽が光る",
+				"kana": "なつのひしゃしにとりのはねがひかる"
+			},
+			{
+				"ja": "自然の調和がここにあり",
+				"kana": "しぜんのちょうわがここにあり"
+			}
+		],
+		"translation": [
+			"A heron spears the fish with swift precision",
+			"Ripples spread across the quiet water",
+			"In a single breath, life transfers",
+			"The bird's feathers glisten in the summer sun",
+			"Here lies the harmony of nature"
+		],
+		"note": "The poem captures a moment of natural predation with vivid imagery, contrasting the stillness of the water with the sudden action of the heron, while reflecting on the cycle of life and the beauty of the natural world."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 17,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 82,
+	"prompt": "A boy skims the stone skilfully",
+	"ranAt": "2026-11-10T14:24:56.112Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3861,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 167,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "石を飛ばす",
+				"kana": "いしをとばす"
+			},
+			{
+				"ja": "少年の手のひら",
+				"kana": "しょうねんのてのひら"
+			},
+			{
+				"ja": "秋の水面に",
+				"kana": "あきのすめんに"
+			},
+			{
+				"ja": "波紋が広がり",
+				"kana": "はもんがひろがり"
+			},
+			{
+				"ja": "静寂に帰る",
+				"kana": "せいじゃくにかえる"
+			}
+		],
+		"translation": [
+			"The stone leaps from his hand",
+			"A boy's open palm",
+			"Across the autumn water",
+			"Ripples spread outward",
+			"Returning into silence"
+		],
+		"note": "The poem captures the fleeting beauty of a simple act in autumn, where the concentric ripples symbolize the disturbance of peace and its gradual return to stillness."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

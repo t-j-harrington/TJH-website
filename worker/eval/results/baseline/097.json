@@ -1,0 +1,92 @@
+{
+	"id": 97,
+	"prompt": "The pine tree holds the snow patiently",
+	"ranAt": "2026-11-10T14:29:05.816Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 6752,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 149,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "松の木は",
+				"kana": "まつのきは"
+			},
+			{
+				"ja": "雪を patiently",
+				"kana": "ゆけを ぴえいて"
+			},
+			{
+				"ja": "抱きしめて",
+				"kana": "だきしめて"
+			},
+			{
+				"ja": "静かに待つ",
+				"kana": "しずかにまつ"
+			},
+			{
+				"ja": "冬の夜に",
+				"kana": "ふゆのよに"
+			}
+		],
+		"translation": [
+			"The pine tree holds",
+			"the snow patiently",
+			"cradling it",
+			"quietly waiting",
+			"on a winter's night"
+		],
+		"note": "The English word 'patiently' is integrated into the second line to preserve the original phrasing, creating a subtle blend of languages that mirrors the enduring patience of nature."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

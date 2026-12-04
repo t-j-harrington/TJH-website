@@ -1,0 +1,93 @@
+{
+	"id": 9,
+	"run": "curated-models",
+	"prompt": "The child flies the kite proudly",
+	"ranAt": "2026-11-10T14:36:07.151Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 13941,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-super-vl:free",
+	"usage": {
+		"completionTokens": 211,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "凧あげる",
+				"kana": "たこあげる"
+			},
+			{
+				"ja": "空に向かう小さな手",
+				"kana": "そらにむかうちいさなて"
+			},
+			{
+				"ja": "糸たぐる",
+				"kana": "いとたぐる"
+			},
+			{
+				"ja": "誇らしげな子供の横顔",
+				"kana": "ほこらしげなこどものよがお"
+			},
+			{
+				"ja": "春風に舞う",
+				"kana": "はるかぜにまう"
+			}
+		],
+		"translation": [
+			"Flying the kite,",
+			"small hands reach toward the sky,",
+			"pulling the string,",
+			"the child's proud profile",
+			"dancing in the spring breeze."
+		],
+		"note": "The poem contrasts the smallness of the child's hands with the vast sky, while 'spring breeze' sets a gentle seasonal mood."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

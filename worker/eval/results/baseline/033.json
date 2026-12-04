@@ -1,0 +1,92 @@
+{
+	"id": 33,
+	"prompt": "The typhoon bends the bamboo violently",
+	"ranAt": "2026-10-29T16:14:24.653Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 7227,
+	"ok": true,
+	"failureReason": null,
+	"model": "poolside/laguna-s-2.1:free",
+	"usage": {
+		"completionTokens": 205,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "台風が",
+				"kana": "たいふうが"
+			},
+			{
+				"ja": "笹を曲げ",
+				"kana": "ささをまがせ"
+			},
+			{
+				"ja": "風になる",
+				"kana": "かぜになる"
+			},
+			{
+				"ja": "夜の中で",
+				"kana": "よるのなかで"
+			},
+			{
+				"ja": "影も怖い",
+				"kana": "かげもこわい"
+			}
+		],
+		"translation": [
+			"The typhoon",
+			"bends the bamboo",
+			"into the wind,",
+			"in the middle of the night,",
+			"even shadows are afraid."
+		],
+		"note": "The bamboo, a symbol of resilience, is bent by the typhoon's force, while the darkness of night makes even shadows tremble — nature's power dwarfs all."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

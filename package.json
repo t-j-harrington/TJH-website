@@ -7,13 +7,16 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "node --test src/lib/*.test.ts"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.0",
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.0",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
+    "@fontsource-variable/noto-sans-jp": "^5.3.1",
     "astro": "^7.2.10",
-    "sharp": "^0.35.4"
+    "sharp": "^0.35.4",
+    "starlight-llms-txt": "^0.12.0"
   }
 }

@@ -1,0 +1,92 @@
+{
+	"id": 12,
+	"prompt": "A young couple crosses the bridge shyly",
+	"ranAt": "2026-10-29T16:07:20.384Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 7675,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 238,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "橋の上",
+				"kana": "はしのうえ"
+			},
+			{
+				"ja": "二人並びて",
+				"kana": "ふたりならびて"
+			},
+			{
+				"ja": "歩幅合わせ",
+				"kana": "ほはばあわせ"
+			},
+			{
+				"ja": "川風そよぐ",
+				"kana": "かわかぜそよぐ"
+			},
+			{
+				"ja": "頬染む春宵",
+				"kana": "ほおそむはるよい"
+			}
+		],
+		"translation": [
+			"Upon the bridge",
+			"the two walk side by side",
+			"matching their strides",
+			"the river breeze stirs gently",
+			"cheeks flush in the spring evening"
+		],
+		"note": "The poem captures the shy synchrony of a young couple on a bridge — adjusting their steps to match each other, while the spring wind and blushing cheeks betray their nervous tenderness."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 58,
+	"prompt": "A lonely woman awaits the ferry patiently",
+	"ranAt": "2026-11-10T14:17:48.763Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3160,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 237,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "港は人の影も消えゆく",
+				"kana": "みなとははとのかげもけゆく"
+			},
+			{
+				"ja": "待つ女の背は冬の光",
+				"kana": "まつおんなのせはふゆのひかり"
+			},
+			{
+				"ja": "波音や遠き方へ消えてゆく",
+				"kana": "なみおとやとほきかたへけてゆく"
+			},
+			{
+				"ja": "桜の花は散れども桜の木",
+				"kana": "さくらのはなちはられどもさくらのき"
+			},
+			{
+				"ja": "待ち人は春の風を待つのみ",
+				"kana": "まちびとははるのかぜをまつのみ"
+			}
+		],
+		"translation": [
+			"The harbor: people's shadows fade away",
+			"The waiting woman's back: winter's light",
+			"The sound of waves: fading toward the distant direction",
+			"Though cherry blossoms scatter, the cherry tree stands",
+			"The waiting person waits only for the spring wind"
+		],
+		"note": "The poem follows the natural cycle of winter fading into spring, mirroring the woman's patient wait."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 17,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

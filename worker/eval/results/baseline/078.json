@@ -1,0 +1,92 @@
+{
+	"id": 78,
+	"prompt": "An old woman tends the grave faithfully",
+	"ranAt": "2026-11-10T14:24:12.684Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2355,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 164,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "老婦や",
+				"kana": "ろうふや"
+			},
+			{
+				"ja": "墓を守る",
+				"kana": "はかをまもる"
+			},
+			{
+				"ja": "雨降る日も",
+				"kana": "あめふるひも"
+			},
+			{
+				"ja": "枯れ葉踏みし",
+				"kana": "かれはばみし"
+			},
+			{
+				"ja": "長き年月を",
+				"kana": "ながきねんげつを"
+			}
+		],
+		"translation": [
+			"An old woman",
+			"guarding the grave",
+			"even on rainy days",
+			"crunching through fallen leaves",
+			"through long years"
+		],
+		"note": "The poem follows the 5-7-5-7-7 mora pattern, depicting a devoted old woman tending a grave through changing seasons and weather."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

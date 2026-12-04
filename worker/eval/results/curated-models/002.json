@@ -1,0 +1,93 @@
+{
+	"id": 2,
+	"run": "curated-models",
+	"prompt": "A small girl chases the butterfly happily",
+	"ranAt": "2026-11-10T14:34:20.917Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 8092,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 197,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "小さな手",
+				"kana": "ちいさなて"
+			},
+			{
+				"ja": "ひらひら舞う蝶",
+				"kana": "ひらひらまうちょう"
+			},
+			{
+				"ja": "追いかけて",
+				"kana": "おいかけて"
+			},
+			{
+				"ja": "笑顔こぼれる",
+				"kana": "えがおこぼれる"
+			},
+			{
+				"ja": "春のひととき",
+				"kana": "はるのひととき"
+			}
+		],
+		"translation": [
+			"Tiny hands reach out",
+			"Towards the fluttering butterfly",
+			"Chasing its dance",
+			"A smile spills across her face",
+			"A moment in spring"
+		],
+		"note": "The poem captures a fleeting moment of innocent joy, using the seasonal word 'spring' (haru) to frame the lightness of the butterfly's flight and the child's laughter."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 4,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

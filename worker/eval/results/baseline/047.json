@@ -1,0 +1,92 @@
+{
+	"id": 47,
+	"prompt": "The autumn wind scatters the maple leaves wildly",
+	"ranAt": "2026-10-29T16:17:52.410Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3089,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 167,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "紅葉散る風の吹きまく秋の空",
+				"kana": "もみじちるかぜのふきまくあきぞら"
+			},
+			{
+				"ja": "夕暮れに舞い落ちてゆく",
+				"kana": "ゆうぐれにまいおちてゆく"
+			},
+			{
+				"ja": "音もなく",
+				"kana": "とものなく"
+			},
+			{
+				"ja": "山路を抜ける風",
+				"kana": "やまじをぬけるかぜ"
+			},
+			{
+				"ja": "心に冷やっと差し込む",
+				"kana": "こころにひやっとさしこむ"
+			}
+		],
+		"translation": [
+			"Maple leaves drift in the autumn wind across the sky",
+			"At dusk they fall, spiraling down",
+			"Silence falls",
+			"The wind cuts through the mountain path",
+			"A chill touches the heart"
+		],
+		"note": "The wind’s wild scattering of leaves mirrors the restless autumn atmosphere."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

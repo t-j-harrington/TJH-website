@@ -1,0 +1,92 @@
+{
+	"id": 36,
+	"prompt": "A bride adjusts the veil nervously",
+	"ranAt": "2026-10-29T16:14:54.988Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4231,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 191,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "花嫁が白衣の裾をいじくる",
+				"kana": "はなよめがしろいごろもすそをいじくる"
+			},
+			{
+				"ja": "春の風がそっと触れるも",
+				"kana": "はるのかぜがそっとふれるも"
+			},
+			{
+				"ja": "袖の雫がきらめきを",
+				"kana": "そでのみずたまがきらめきを"
+			},
+			{
+				"ja": "心は揺らぎ夜を越す",
+				"kana": "こころはゆらぎよをこす"
+			},
+			{
+				"ja": "祈りの糸が細くなる",
+				"kana": "いのりのいとがほそくなる"
+			}
+		],
+		"translation": [
+			"The bride fidgets with the hem of her white gown",
+			"The spring breeze brushes softly by",
+			"Drops of dew sparkle on her sleeves",
+			"Her heart trembles through the night",
+			"A prayer's thread grows thin and frail"
+		],
+		"note": "The veil becomes a trembling prayer, fragile like a thread."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 18,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

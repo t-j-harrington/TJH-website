@@ -1,0 +1,93 @@
+{
+	"id": 10,
+	"run": "curated-models",
+	"prompt": "A crow steals the persimmon boldly",
+	"ranAt": "2026-11-10T14:36:17.630Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 6406,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 185,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "柿の実を",
+				"kana": "かきのみを"
+			},
+			{
+				"ja": "さらう烏",
+				"kana": "さらうからす"
+			},
+			{
+				"ja": "青空に",
+				"kana": "あおぞらに"
+			},
+			{
+				"ja": "黒き影一つ",
+				"kana": "くろきかげひとつ"
+			},
+			{
+				"ja": "秋風に笑う",
+				"kana": "あきかぜにわらう"
+			}
+		],
+		"translation": [
+			"The persimmon fruit",
+			"Snatched away by the crow",
+			"Into the blue sky",
+			"A single black shadow",
+			"Laughing in the autumn wind"
+		],
+		"note": "The poem contrasts the bright blue autumn sky and orange fruit with the bold black silhouette of the crow, personifying the thief as laughing at its own audacity."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

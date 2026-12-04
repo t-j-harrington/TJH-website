@@ -1,0 +1,93 @@
+{
+	"id": 3,
+	"run": "curated-models",
+	"prompt": "The farmer harvests the rice carefully",
+	"ranAt": "2026-11-10T14:34:51.876Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 14052,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-super-vl:free",
+	"usage": {
+		"completionTokens": 196,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "黄金の稲",
+				"kana": "こがねのいね"
+			},
+			{
+				"ja": "鎌を入れて",
+				"kana": "かまをいれて"
+			},
+			{
+				"ja": "秋の風",
+				"kana": "あきのかぜ"
+			},
+			{
+				"ja": "穂を揺らしながら",
+				"kana": "ほをゆらしながら"
+			},
+			{
+				"ja": "慎みて刈る",
+				"kana": "つつしみてかる"
+			}
+		],
+		"translation": [
+			"Golden rice stalks",
+			"the sickle cuts through",
+			"autumn wind",
+			"swaying the ears gently",
+			"harvesting with care"
+		],
+		"note": "The poem uses kogo (golden rice) and aki no kaze as autumn imagery, with ながら linking the swaying stalks to the careful act of reaping."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

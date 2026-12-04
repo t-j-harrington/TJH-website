@@ -1,0 +1,92 @@
+{
+	"id": 43,
+	"prompt": "The firework lights the summer sky brightly",
+	"ranAt": "2026-10-29T16:17:21.314Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 17723,
+	"ok": true,
+	"failureReason": null,
+	"model": "poolside/laguna-s-2.1:free",
+	"usage": {
+		"completionTokens": 241,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "夏空に火が焔",
+				"kana": "ながぞらにひがやま"
+			},
+			{
+				"ja": "花火が弾け散る",
+				"kana": "はなびがひろひろひろ"
+			},
+			{
+				"ja": "一瞬の夢",
+				"kana": "いっしゅんのゆめ"
+			},
+			{
+				"ja": "涼しい風が吹く",
+				"kana": "すずしいかぜがふく"
+			},
+			{
+				"ja": "永遠の輝き",
+				"kana": "とわのかがやき"
+			}
+		],
+		"translation": [
+			"Summer sky ignites with fire",
+			"Fireworks burst and scatter bright",
+			"A fleeting dream appears",
+			"A cool breeze begins to blow",
+			"A timeless, glowing light"
+		],
+		"note": "The poem contrasts the brief, explosive beauty of fireworks with the enduring image of their lingering light, set against the cooling evening breeze."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

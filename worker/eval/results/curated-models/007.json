@@ -1,0 +1,93 @@
+{
+	"id": 7,
+	"run": "curated-models",
+	"prompt": "The wind shakes the cherry blossoms gently",
+	"ranAt": "2026-11-10T14:35:39.034Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 9724,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 202,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "風さやか",
+				"kana": "かぜさやか"
+			},
+			{
+				"ja": "桜揺らして",
+				"kana": "さくらゆらして"
+			},
+			{
+				"ja": "花びら舞う",
+				"kana": "はなびらまう"
+			},
+			{
+				"ja": "春の光に",
+				"kana": "はるのひかりに"
+			},
+			{
+				"ja": "儚く散りゆく",
+				"kana": "はかなくちりゆく"
+			}
+		],
+		"translation": [
+			"The wind blows clear",
+			"Gently shaking the cherry blossoms",
+			"Petals dance and flutter",
+			"In the spring sunlight",
+			"Fleeting, they fall away"
+		],
+		"note": "The poem captures the delicate moment when a clear spring wind stirs cherry blossoms, sending petals dancing in the light before they fall, emphasizing mono no aware — the beauty of impermanence."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

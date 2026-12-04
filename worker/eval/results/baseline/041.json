@@ -1,0 +1,33 @@
+{
+	"id": 41,
+	"prompt": "The teacher erases the blackboard tiredly",
+	"ranAt": "2026-10-29T16:16:47.733Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4703,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "cohere/north-mini-code:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "cohere/north-mini-code:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"教員が黒板を疲れて消す\",\"kana\":\"きょうぎんがこくばんをあきれてけす\"},{\"ja\":\"夜明けの光が冷める白壁\",\"kana\":\"よあけのひかりがひえるしろかべ\"},{\"ja\":\"鉛筆の粉が舞い散る教室\",\"kana\":\"えんぴつのこがまいつむかせるきょうしつ\"},{\"ja\":\"一日の重みが降り注ぐように\",\"kana\":\"いちにちのおもみがふりそそぐように\"},{\"ja\":\"静寂が響く廊下の向こう\",\"kana\":\"せいかくがひびくろうかのむこう\"}],\"translation\":[\"The teacher wipes the board, weary and slow,\",\"\",\"A lone desk remains, dust motes drifting free,\",\"The classroom breathes, heavy with unspoken words,\",\"Each step a weight, echoing in empty halls,\",\"Silence stretches, endless as the n"
+	},
+	"workerLogs": [
+		"invalid output cohere/north-mini-code:free stop {\"lines\":[{\"ja\":\"教員が黒板を疲れて消す\",\"kana\":\"きょうぎんがこくばんをあきれてけす\"},{\"ja\":\"夜明けの光が冷める白壁\",\"kana\":\"よあけのひかりがひえるしろかべ\"},{\"ja\":\"鉛筆の粉が舞い散る教室\",\"kana\":\"えんぴつのこがまいつむかせるきょうしつ\"},{\"ja\":\"一日の重みが降り注ぐように\",\"kana\":\"いちにちのおもみがふりそそぐように\"},{\"ja\":\"静寂が響く廊下の向こう\",\"kana\":\"せいかくがひびくろうかのむこう\"}],\"translation\":[\"The teacher wipes the board, weary and slow,\",\"\",\"A lone desk remains, dust motes drifting free,\",\"The classroom breathes, heavy with unspoken words,\",\"Each step a weight, echoing in empty halls,\",\"Silence stretches, endless as the n"
+	]
+}

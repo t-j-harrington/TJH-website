@@ -1,0 +1,95 @@
+{
+	"id": 75,
+	"prompt": "The north wind rattles the shutters loudly",
+	"ranAt": "2026-11-10T14:23:46.362Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 65790,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 1198,
+		"reasoningTokens": 1008
+	},
+	"reasoningChars": 1874,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "北風が",
+				"kana": "きたかぜが"
+			},
+			{
+				"ja": "雨戸を鳴らし",
+				"kana": "あまどをならし"
+			},
+			{
+				"ja": "夜半過ぎよ",
+				"kana": "よわすぎよ"
+			},
+			{
+				"ja": "眠りの糸を",
+				"kana": "ねむりのいとを"
+			},
+			{
+				"ja": "切り裂く音よ",
+				"kana": "きりさくおとよ"
+			}
+		],
+		"translation": [
+			"The north wind blows",
+			"Rattling the shutters loud",
+			"Past midnight's hour",
+			"The thread of sleep",
+			"Is cut by the sound"
+		],
+		"note": "The poem personifies the north wind as actively cutting the fragile thread of sleep with its noisy rattling of shutters deep in the night."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 5,
+	"perfectPattern": true,
+	"failure": null,
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed"
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"id": 61,
+	"prompt": "The kitten tangles the yarn playfully",
+	"ranAt": "2026-11-10T14:19:18.311Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5796,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 269,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "猫が糸を遊ぶように巻きつける",
+				"kana": "ねこがいとをあそぶようにまきつける"
+			},
+			{
+				"ja": "赤い毛糸の蛇が部屋中駆け",
+				"kana": "あかいけいとのへびがへやじゅうかけ"
+			},
+			{
+				"ja": "爪先で編み物の残りを",
+				"kana": "つめさしであみものののこりを"
+			},
+			{
+				"ja": "夢中で渦を巻いて行きます",
+				"kana": "むちゅうでうずをまいていきます"
+			},
+			{
+				"ja": "やがて糸は猫の首を縄張り",
+				"kana": "やがていとはねこのくびをのばり"
+			}
+		],
+		"translation": [
+			"The kitten winds the thread as if at play",
+			"A red yarn snake dashes through the room",
+			"With its paws, it chases the knitting remains",
+			"In a frenzy, it spins a vortex of its own",
+			"Soon the yarn becomes a noose around the cat's neck"
+		],
+		"note": "The poem captures the playful chaos of a kitten tangled in yarn, using the metaphor of a 'snake' and 'noose' to reflect both the movement and the inevitable snare of domestic play."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 17,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

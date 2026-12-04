@@ -1,0 +1,92 @@
+{
+	"id": 49,
+	"prompt": "The lighthouse sweeps the dark sea endlessly",
+	"ranAt": "2026-10-29T16:18:07.978Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4314,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 160,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "波を切り裂く光の塔",
+				"kana": "なみきりさくひかりのとう"
+			},
+			{
+				"ja": "夜の海を独り照らす",
+				"kana": "よるのうみひとりてらす"
+			},
+			{
+				"ja": "微かな波の音",
+				"kana": "びかななみのと"
+			},
+			{
+				"ja": "灯台守の嘆き",
+				"kana": "とうだいもりのなげき"
+			},
+			{
+				"ja": "夜は静かに巡る",
+				"kana": "よるはしずかにめぐる"
+			}
+		],
+		"translation": [
+			"Waves cut by the light of the tower",
+			"Alone it lights the night sea",
+			"Soft the sound of waves",
+			"The keeper's sorrow unspoken",
+			"Night drifts on in quiet"
+		],
+		"note": "The lighthouse becomes a silent keeper, its light a lonely promise against endless night."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,35 @@
+{
+	"id": 90,
+	"prompt": "A student folds the paper crane carefully",
+	"ranAt": "2026-11-10T14:26:47.146Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 23617,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "cohere/north-mini-code:free",
+	"usage": null,
+	"reasoningChars": 9072,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "cohere/north-mini-code:free",
+		"finishReason": "length",
+		"rawContent": ""
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output cohere/north-mini-code:free length "
+	]
+}

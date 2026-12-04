@@ -1,0 +1,33 @@
+{
+	"id": 74,
+	"prompt": "A painter mixes the colours thoughtfully",
+	"ranAt": "2026-11-10T14:22:36.510Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2270,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"画家は　色を混ぜて　静かに\",\"kana\":\"がかいは　いろをあぜて　しずかに\",\"translation\":\"The painter gently blends the hues,\",\"note\":\"The quiet focus of mixing paints.\"},{\"ja\":\"深き緑と　赤の息吹を　合わせる\",\"kana\":\"ふかきみどりと　あかのいきぶれを　あわせる\",\"translation\":\"deep green and the breath of red,\",\"note\":\"Colors breathe together in harmony.\"},{\"ja\":\"筆先が　語らぬ　調べを　紡ぐ\",\"kana\":\"ふでさきが　かたらぬ　とべを　つむぐ\",\"translation\":\"the brush's quiet song weaves,\",\"note\":\"The brush creates a silent melody.\"},{\"ja\":\"ひとときの　光　キャンバスに　宿る\",\"kana\":\"ひとときの　ひかり　きゃんばすに　や"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free stop {\"lines\":[{\"ja\":\"画家は　色を混ぜて　静かに\",\"kana\":\"がかいは　いろをあぜて　しずかに\",\"translation\":\"The painter gently blends the hues,\",\"note\":\"The quiet focus of mixing paints.\"},{\"ja\":\"深き緑と　赤の息吹を　合わせる\",\"kana\":\"ふかきみどりと　あかのいきぶれを　あわせる\",\"translation\":\"deep green and the breath of red,\",\"note\":\"Colors breathe together in harmony.\"},{\"ja\":\"筆先が　語らぬ　調べを　紡ぐ\",\"kana\":\"ふでさきが　かたらぬ　とべを　つむぐ\",\"translation\":\"the brush's quiet song weaves,\",\"note\":\"The brush creates a silent melody.\"},{\"ja\":\"ひとときの　光　キャンバスに　宿る\",\"kana\":\"ひとときの　ひかり　きゃんばすに　や"
+	]
+}
