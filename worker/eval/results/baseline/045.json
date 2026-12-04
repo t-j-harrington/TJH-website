@@ -1,0 +1,33 @@
+{
+	"id": 45,
+	"prompt": "The sparrow pecks the rice grains quickly",
+	"ranAt": "2026-10-29T16:17:37.472Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3146,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "cohere/north-mini-code:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "cohere/north-mini-code:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"雀が稲を啄む早さかな\",\"kana\":\"すずめがいねをつつくはやさかな\"},{\"ja\":\"穂波立つ秋の田に\",\"kana\":\"ほなだつあきたのた\"},{\"ja\":\"一羽飛び\",\"kana\":\"いihubitoobito\"},{\"ja\":\"急ぐ手の\",\"kana\":\"いそぐて\"},{\"ja\":\"命の\",\"kana\":\"いのちの\"}],\"translation\":[\"The sparrow pecks the rice swiftly,\",\"\",\"A flock dances in autumn fields\",\"One bird darts\",\"Hastening hands\",\"Life's brief breath\"],\"note\":\"The poem captures the swift, urgent motion of a sparrow gathering rice, echoing the hurried labor of harvest time.\"}"
+	},
+	"workerLogs": [
+		"invalid output cohere/north-mini-code:free stop {\"lines\":[{\"ja\":\"雀が稲を啄む早さかな\",\"kana\":\"すずめがいねをつつくはやさかな\"},{\"ja\":\"穂波立つ秋の田に\",\"kana\":\"ほなだつあきたのた\"},{\"ja\":\"一羽飛び\",\"kana\":\"いihubitoobito\"},{\"ja\":\"急ぐ手の\",\"kana\":\"いそぐて\"},{\"ja\":\"命の\",\"kana\":\"いのちの\"}],\"translation\":[\"The sparrow pecks the rice swiftly,\",\"\",\"A flock dances in autumn fields\",\"One bird darts\",\"Hastening hands\",\"Life's brief breath\"],\"note\":\"The poem captures the swift, urgent motion of a sparrow gathering rice, echoing the hurried labor of harvest time.\"}"
+	]
+}

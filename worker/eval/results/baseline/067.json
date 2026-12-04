@@ -1,0 +1,92 @@
+{
+	"id": 67,
+	"prompt": "The wave breaks the sandcastle mercilessly",
+	"ranAt": "2026-11-10T14:21:17.729Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2275,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-super-vl:free",
+	"usage": {
+		"completionTokens": 177,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "砂の城",
+				"kana": "すなのしろ"
+			},
+			{
+				"ja": "波が砕きゆく",
+				"kana": "なみがくだきゆく"
+			},
+			{
+				"ja": "白き泡",
+				"kana": "しろきあわ"
+			},
+			{
+				"ja": "残るは跡のみ",
+				"kana": "のこるはあとのみ"
+			},
+			{
+				"ja": "潮の引く音",
+				"kana": "しおのひくおと"
+			}
+		],
+		"translation": [
+			"Sand castle",
+			"waves crush it apart",
+			"white foam",
+			"only traces remain",
+			"sound of the ebbing tide"
+		],
+		"note": "The poem uses the fleeting sandcastle as an image of impermanence, with the receding tide marking the silence after destruction."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 5,
+	"prompt": "The cat watches the goldfish hungrily",
+	"ranAt": "2026-10-29T16:06:14.296Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 15648,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": {
+		"completionTokens": 182,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "猫の目",
+				"kana": "ねこのめ"
+			},
+			{
+				"ja": "飼い飼いの金魚",
+				"kana": "かいしかいのきんぎょ"
+			},
+			{
+				"ja": "水面に映る",
+				"kana": "すいめんにうつる"
+			},
+			{
+				"ja": "欲張りの息",
+				"kana": "ほっぱりのいき"
+			},
+			{
+				"ja": "一匹の命揺れる",
+				"kana": "ひきのいのちゆれる"
+			}
+		],
+		"translation": [
+			"Cat's eyes",
+			"Watch the captive goldfish",
+			"Reflected on the water's surface",
+			"Breath of greedy desire",
+			"One life trembles"
+		],
+		"note": "The cat's intense gaze creates a tense, fleeting moment."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,93 @@
+{
+	"id": 8,
+	"run": "curated-models",
+	"prompt": "A grandmother folds the kimono lovingly",
+	"ranAt": "2026-11-10T14:35:49.145Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 6045,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 205,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "祖母の手は",
+				"kana": "そぼのては"
+			},
+			{
+				"ja": "着物たたみて",
+				"kana": "きものたたみて"
+			},
+			{
+				"ja": "しわよせば",
+				"kana": "しわよせば"
+			},
+			{
+				"ja": "懐かしき香り",
+				"kana": "なつかしいかおり"
+			},
+			{
+				"ja": "指先に残る",
+				"kana": "ゆびさきにのこる"
+			}
+		],
+		"translation": [
+			"Grandmother's hands",
+			"fold the kimono smooth",
+			"pressing out the creases",
+			"a nostalgic scent rises",
+			"lingering on her fingertips"
+		],
+		"note": "The poem captures the tactile intimacy of folding a kimono, where the gesture releases the scent of the wearer's life — incense, camphor, time — leaving it on the hands that cared for it."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

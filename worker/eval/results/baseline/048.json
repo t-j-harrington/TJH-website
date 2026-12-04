@@ -1,0 +1,92 @@
+{
+	"id": 48,
+	"prompt": "A calligrapher grinds the ink stick calmly",
+	"ranAt": "2026-10-29T16:17:59.595Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3106,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 179,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "墨すりて",
+				"kana": "すみすりて"
+			},
+			{
+				"ja": "水面に映る",
+				"kana": "みなもにうつる"
+			},
+			{
+				"ja": "冬の月",
+				"kana": "ふゆのつき"
+			},
+			{
+				"ja": "筆先に宿す",
+				"kana": "ふでさきにやどす"
+			},
+			{
+				"ja": "静寂の色",
+				"kana": "せいじゃくのいろ"
+			}
+		],
+		"translation": [
+			"Grinding the ink stick,",
+			"The winter moon reflects",
+			"On the water's surface —",
+			"I lodge it in the brush tip:",
+			"The color of silence."
+		],
+		"note": "The poem links the physical act of grinding ink (sumi-suri) with the stillness of a winter moon reflected in the inkstone's water, transferring that quiet light onto the brush."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 4,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

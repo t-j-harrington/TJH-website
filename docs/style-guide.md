@@ -20,8 +20,8 @@ Use the tokens, never the hex values. The values are listed here for reference o
 
 | Role | Token | Value | Notes |
 | --- | --- | --- | --- |
-| Primary accent (both themes) | `--sl-color-accent` | `#ff3855` | Brand red-pink. Used for links, hero roles and the logo mark. |
-| Accent high, dark mode | `--sl-color-accent-high` | `#73deff` | Cyan. Used for the wordmark in dark mode. |
+| Primary accent (both themes) | `--sl-color-accent` | `#ff3855` | Brand red-pink. Used for links and the light-mode logo mark. |
+| Accent high, dark mode | `--sl-color-accent-high` | `#73deff` | Cyan. Used for the wordmark and hero roles in dark mode. |
 | Accent high, light mode | `--sl-color-accent-high` | `#640101` | Deep red. |
 | Accent low, dark mode | `--sl-color-accent-low` | `#450d08` | Tinted backgrounds. |
 | Accent low, light mode | `--sl-color-accent-low` | `#ffc8bf` | Tinted backgrounds. |
@@ -49,7 +49,8 @@ colour and `--sl-color-black` is always the page background.
 - Secondary text, such as taglines: `--sl-color-gray-2`.
 - Icon buttons: `--sl-color-gray-2` or `--sl-color-gray-3` at rest, `--sl-color-white` on hover.
 - Emphasis and highlight text: `--sl-color-accent`.
-- Social and inline icon links: `--sl-color-text-accent` (see `SocialIcons.astro`).
+- Accent text that should switch with the theme (red in light, cyan in dark), such as the hero roles, social and
+  inline icon links: `--sl-color-text-accent` (see `RoleScroller.astro`, `SocialIcons.astro`).
 
 ## Typography
 
@@ -78,7 +79,7 @@ The mark is a circle containing a code symbol (`</>`), in `#ff3855`.
 | `src/assets/th-logo-light.svg` | Header wordmark in light mode (red mark, black text) |
 | `src/assets/th-logo-dark.svg` | Header wordmark in dark mode (cyan mark, white text) |
 | `src/assets/site-logo.svg` | Standalone mark, for example as an inline logo for freelance work |
-| `public/favicon.svg` | Favicon. Same artwork as `site-logo.svg`. |
+| `public/favicon.svg` | Favicon. Same artwork as `site-logo.svg`, but an embedded `prefers-color-scheme` style turns the mark cyan (`#73deff`) in dark mode to match the dark wordmark. It follows the browser/OS setting, not the site's theme toggle. |
 
 Any new logo variant needs a light and a dark version, or a single colour that has enough contrast on both
 backgrounds.

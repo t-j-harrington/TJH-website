@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import starlightLlmsTxt from 'starlight-llms-txt';
 import { RenderTemplateResult } from 'astro/runtime/server/render/astro/render-template.js';
 
 // https://astro.build/config
@@ -8,6 +9,24 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Thomas James Harrington',
+			plugins: [
+				// Generates /llms.txt (an index of pages), /llms-full.txt (every page as Markdown) and /llms-small.txt
+				// (a trimmed version) at build time, so LLMs can read the site. See https://llmstxt.org/.
+				starlightLlmsTxt({
+					projectName: 'Thomas James Harrington',
+					description:
+						'Portfolio of Thomas James Harrington, a technical writer and developer advocate with a background in SaaS, fintech, API documentation and Japanese-to-English translation.',
+					// Strips the "Section titled …" anchor link Starlight adds after every heading.
+					customSelectors: { all: ['.sl-anchor-link'] },
+					optionalLinks: [
+						{
+							label: 'CV (PDF)',
+							url: 'https://tjharrington.co.uk/thomas-harrington-cv.pdf',
+							description: 'Thomas’s current CV.',
+						},
+					],
+				}),
+			],
 			customCss: [
 				// Variable fonts (all weights in one file each); applied via --sl-font / --sl-font-mono in custom.css.
 				'@fontsource-variable/atkinson-hyperlegible-next/wght.css',

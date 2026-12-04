@@ -1,0 +1,92 @@
+{
+	"id": 50,
+	"prompt": "A grandfather winds the clock carefully",
+	"ranAt": "2026-10-29T16:18:14.639Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2582,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 200,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "祖父が 時計を ゆっくりと",
+				"kana": "ふくろが とけいを ゆっくりと"
+			},
+			{
+				"ja": "糸を巻き 刻む音が",
+				"kana": "いとをまき きざむおとが"
+			},
+			{
+				"ja": "部屋中に 静かに",
+				"kana": "へやなかに しずかに"
+			},
+			{
+				"ja": "重なりゆく時間の",
+				"kana": "かさなりゆくじかんの"
+			},
+			{
+				"ja": "温もりを運ぶ】",
+				"kana": "ぬくもりをはこぶ"
+			}
+		],
+		"translation": [
+			"Grandfather winds the clock slowly",
+			"Thread turns, ticking sound",
+			"Quietly through the room",
+			"Time overlapping gently",
+			"Carrying warmth"
+		],
+		"note": "The verb 「巻く」(maku, to wind) plays on the thread (糸) that turns the mechanism."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

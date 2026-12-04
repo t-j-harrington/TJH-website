@@ -1,0 +1,29 @@
+{
+	"id": 65,
+	"prompt": "The night train crosses the plain slowly",
+	"ranAt": "2026-11-10T14:20:30.513Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 10664,
+	"ok": false,
+	"failureReason": "busy",
+	"model": null,
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": [
+		"upstream stream error {\"code\":400,\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"metadata\":{\"error_type\":\"invalid_request\"}}"
+	]
+}

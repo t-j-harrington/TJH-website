@@ -1,0 +1,92 @@
+{
+	"id": 22,
+	"prompt": "A potter shapes the bowl delicately",
+	"ranAt": "2026-10-29T16:09:36.468Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 8135,
+	"ok": true,
+	"failureReason": null,
+	"model": "poolside/laguna-s-2.1:free",
+	"usage": {
+		"completionTokens": 254,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "泥の匂う窯で",
+				"kana": "でのにおうやきで"
+			},
+			{
+				"ja": "指の腹でやわく",
+				"kana": "ゆびのはらでやわく"
+			},
+			{
+				"ja": "円い形に",
+				"kana": "まどいかたちに"
+			},
+			{
+				"ja": "火の中でゆっくりと",
+				"kana": "かのなかでゆっくりと"
+			},
+			{
+				"ja": "焼きあがる器の心",
+				"kana": "やきあがるかきのこころ"
+			}
+		],
+		"translation": [
+			"In the clay-scented kiln,",
+			"with gentle fingertips,",
+			"into a round form,",
+			"slowly within the fire,",
+			"the vessel's spirit rises."
+		],
+		"note": "The poem moves from the potter's hands to the kiln's fire, ending with the 'heart' (kokoro) of the vessel, suggesting the bowl gains its own life through the transformation of earth and flame."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

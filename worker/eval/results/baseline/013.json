@@ -1,0 +1,92 @@
+{
+	"id": 13,
+	"prompt": "The baker kneads the dough firmly",
+	"ranAt": "2026-10-29T16:07:27.775Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3336,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 259,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "パン屋の　こねる手つきに　春の息",
+				"kana": "ぱんやの　こねるてつきに　はるのいき"
+			},
+			{
+				"ja": "粉の舞う　朝の光に　輝き",
+				"kana": "こものまうあさのひかりに　かがやき"
+			},
+			{
+				"ja": "ふくらむを　待つ心に　静けさ",
+				"kana": "ふくらむを　まつこころに　しずけさ"
+			},
+			{
+				"ja": "ふんわりと　立ち上がる匂い　春の匂",
+				"kana": "ふんわりと　たちあがるにおい　はるのにおい"
+			},
+			{
+				"ja": "焼きあがる　その瞬間を　見守る",
+				"kana": "やきあがる　そのしゅじんかんを　みまもる"
+			}
+		],
+		"translation": [
+			"The baker kneads the dough firmly, a breath of spring.",
+			"Flour dances in the morning light, shimmering bright.",
+			"In waiting, a quiet heart, the dough rises slow.",
+			"A soft scent lifts, the spring fragrance, rich and whole.",
+			"I watch the moment it bakes, the scene unfolds."
+		],
+		"note": "The baker’s rhythmic kneading mirrors the awakening of spring, turning simple bread‑making into a seasonal ritual."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 16,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 19,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 17,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

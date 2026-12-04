@@ -1,0 +1,92 @@
+{
+	"id": 3,
+	"prompt": "The farmer harvests the rice carefully",
+	"ranAt": "2026-10-29T16:05:47.080Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3162,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 216,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "田んぼの稲 刈る音や",
+				"kana": "たんぼのいな きるおとや"
+			},
+			{
+				"ja": "静かに過ぐる 秋の風",
+				"kana": "しずかにおぐる あきのかぜ"
+			},
+			{
+				"ja": "黄金の実 手に乗せる",
+				"kana": "こがねのみ てにもせる"
+			},
+			{
+				"ja": "手つむぎの重み 静かに",
+				"kana": "てつむぎの おもきに"
+			},
+			{
+				"ja": "命つなぐ 丁寧さかな",
+				"kana": "いのちつなぐ ていねいさかな"
+			}
+		],
+		"translation": [
+			"The field's rice, reaping sound or",
+			"Quietly passes autumn's wind",
+			"Golden fruit on hand placed",
+			"The weight of hand-spun thread, quietly",
+			"Tying life, carefulness, how lovely"
+		],
+		"note": "The sound of harvesting and the weight of hand-tended rice evoke the farmer's gentle labor."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

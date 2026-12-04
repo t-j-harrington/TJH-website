@@ -1,0 +1,92 @@
+{
+	"id": 79,
+	"prompt": "The stream polishes the stones endlessly",
+	"ranAt": "2026-11-10T14:24:26.430Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 9670,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 187,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "清流や",
+				"kana": "せいりゅうや"
+			},
+			{
+				"ja": "石を磨く",
+				"kana": "いしをみがく"
+			},
+			{
+				"ja": "音さやかに",
+				"kana": "おとさやかに"
+			},
+			{
+				"ja": "時を経るごと",
+				"kana": "ときをへるごと"
+			},
+			{
+				"ja": "丸みを増せり",
+				"kana": "まるみをませり"
+			}
+		],
+		"translation": [
+			"clear stream —",
+			"polishing the stones",
+			"sound crisp and bright",
+			"each time the years go by",
+			"they grow rounder still"
+		],
+		"note": "The poem captures the endless, patient work of water shaping stone, where the clear sound of the current marks the passage of time and the stones' growing smoothness."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

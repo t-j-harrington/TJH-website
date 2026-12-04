@@ -1,0 +1,92 @@
+{
+	"id": 64,
+	"prompt": "A girl presses the flower carefully",
+	"ranAt": "2026-11-10T14:20:15.665Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1302,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 161,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "少女が花をそっと押さえる",
+				"kana": "しょうじょがはなをそっとおさえる"
+			},
+			{
+				"ja": "蕾の脆き命を",
+				"kana": "つぼみのかわきょうめいを"
+			},
+			{
+				"ja": "春の風",
+				"kana": "はるのかぜ"
+			},
+			{
+				"ja": "震える手でにじむる",
+				"kana": "ふるえるてでにじむる"
+			},
+			{
+				"ja": "儚き絆",
+				"kana": "はかなききずな"
+			}
+		],
+		"translation": [
+			"A girl gently presses the flower",
+			"The fragile bud's quiet breath",
+			"Spring wind blows by",
+			"Her trembling hand leaves a stain",
+			"A fleeting bond"
+		],
+		"note": "The poem explores the delicate balance between care and vulnerability, using the act of pressing a flower to symbolize tender yet fleeting connections."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

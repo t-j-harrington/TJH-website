@@ -1,0 +1,92 @@
+{
+	"id": 85,
+	"prompt": "The mosquito bites the sleeper persistently",
+	"ranAt": "2026-11-10T14:25:47.314Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1193,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 173,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "蚊が寝ている人を執拗に刺す",
+				"kana": "かがいねているひとをしつようにさす"
+			},
+			{
+				"ja": "夜の帳は暗く広がり",
+				"kana": "よるのとばりはくらきひろがる"
+			},
+			{
+				"ja": "腕に腫れを",
+				"kana": "うでにはれを"
+			},
+			{
+				"ja": "熱い血の味に",
+				"kana": "あついうけに"
+			},
+			{
+				"ja": "夜は静かに呻く",
+				"kana": "よるはしずかにうめく"
+			}
+		],
+		"translation": [
+			"A mosquito bites the sleeper relentlessly",
+			"The night sky darkens, a heavy veil",
+			"Swelling on the arm",
+			"The taste of warm blood",
+			"The night sighs in quiet anguish"
+		],
+		"note": "The poem captures the relentless irritation of a mosquito, turning the nocturnal intrusion into a quiet, almost breathing, lament."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 17,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 14,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 95,
+	"prompt": "The first frost whitens the garden overnight",
+	"ranAt": "2026-11-10T14:28:45.233Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3239,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 228,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "初霜 や 白く 咲く 花",
+				"kana": "はつしもや しろく さく はな"
+			},
+			{
+				"ja": "庭の 花は しのぶ 衣",
+				"kana": "にわのはなは しのぶころも"
+			},
+			{
+				"ja": "冷たき 風が 吹き渡る",
+				"kana": "つめたき かぜが ふきわたる"
+			},
+			{
+				"ja": "白き 霜の 道を 歩む",
+				"kana": "しろき しもの みちを あゆむ"
+			},
+			{
+				"ja": "冬の 始まりを 感じて",
+				"kana": "ふゆのはじまりを かんじて"
+			}
+		],
+		"translation": [
+			"First frost, white flowers bloom",
+			"Garden blossoms in hiding clothes",
+			"Cold winds blow across",
+			"Walking the white frost path",
+			"Feeling winter's beginning"
+		],
+		"note": "The poem moves from the initial frost's arrival to the garden's quiet response, ending with the season's onset."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

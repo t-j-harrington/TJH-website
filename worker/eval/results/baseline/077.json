@@ -1,0 +1,92 @@
+{
+	"id": 77,
+	"prompt": "The rooster greets the dawn loudly",
+	"ranAt": "2026-11-10T14:24:06.244Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 1165,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 233,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "鶏が夜明けを鳴く",
+				"kana": "にわとりがよあけをなく"
+			},
+			{
+				"ja": "金の雛壇に昇り",
+				"kana": "きんのひなだんにのぼり"
+			},
+			{
+				"ja": "光が差す",
+				"kana": "ひかりがさす"
+			},
+			{
+				"ja": "世界が目覚め",
+				"kana": "せかいめざめ"
+			},
+			{
+				"ja": "新しい歌を歌う",
+				"kana": "あたらしいうたをうたう"
+			}
+		],
+		"translation": [
+			"The rooster heralds dawn with a crow",
+			"Ascending the golden dawn stage",
+			"Light pierces the quiet",
+			"The world awakens",
+			"Singing a fresh song of morning"
+		],
+		"note": "The rooster’s call marks the transition from night to day, turning the ordinary morning into a ceremonial rise."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

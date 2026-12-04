@@ -1,0 +1,92 @@
+{
+	"id": 17,
+	"prompt": "The moon lights the river softly",
+	"ranAt": "2026-10-29T16:08:47.423Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 8820,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 227,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "月光り",
+				"kana": "つきあかり"
+			},
+			{
+				"ja": "川面を撫でて",
+				"kana": "かわもをなでて"
+			},
+			{
+				"ja": "流れゆく",
+				"kana": "ながれゆく"
+			},
+			{
+				"ja": "銀の糸引き",
+				"kana": "ぎんのいとひき"
+			},
+			{
+				"ja": "夜は深みゆく",
+				"kana": "よはふかみゆく"
+			}
+		],
+		"translation": [
+			"Moonlight",
+			"strokes the river's surface,",
+			"flowing onward—",
+			"drawing threads of silver,",
+			"the night deepens."
+		],
+		"note": "The poem captures the gentle interaction of moonlight on water, visualizing the reflection as silver threads being pulled along the current as night advances."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 5,
+	"perfectPattern": true,
+	"failure": null,
+	"workerLogs": []
+}

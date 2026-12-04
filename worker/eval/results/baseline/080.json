@@ -1,0 +1,92 @@
+{
+	"id": 80,
+	"prompt": "A hiker reaches the summit breathlessly",
+	"ranAt": "2026-11-10T14:24:35.769Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5271,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-super-vl:free",
+	"usage": {
+		"completionTokens": 170,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "山頂に",
+				"kana": "さんちょうに"
+			},
+			{
+				"ja": "息を切らせて",
+				"kana": "いきをきらせて"
+			},
+			{
+				"ja": "立ち尽くす",
+				"kana": "たちつくす"
+			},
+			{
+				"ja": "風雲の彼方へ",
+				"kana": "かぜくものかなたへ"
+			},
+			{
+				"ja": "瞳吸い込む",
+				"kana": "ひとみこいこむ"
+			}
+		],
+		"translation": [
+			"At the summit",
+			"breathless, I stand",
+			"gazing beyond",
+			"where wind and clouds wander",
+			"my eyes drink it all in"
+		],
+		"note": "The poem captures the hiker's awe at the vast sky after the climb."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 9,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 4,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

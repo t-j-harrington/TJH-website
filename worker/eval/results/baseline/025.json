@@ -1,0 +1,92 @@
+{
+	"id": 25,
+	"prompt": "The fox crosses the frozen field cautiously",
+	"ranAt": "2026-10-29T16:10:10.698Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 2243,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 136,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "狐が",
+				"kana": "きつねが"
+			},
+			{
+				"ja": "氷の原を",
+				"kana": "こおりのはらを"
+			},
+			{
+				"ja": "慎かに",
+				"kana": "つつしかに"
+			},
+			{
+				"ja": "渡る",
+				"kana": "わたる"
+			},
+			{
+				"ja": "冬の風",
+				"kana": "ふゆのかぜ"
+			}
+		],
+		"translation": [
+			"Fox that",
+			"across the frozen plain",
+			"carefully treads",
+			"crosses over",
+			"winter's cold wind"
+		],
+		"note": "The final line shifts from the fox's cautious movement to the biting chill of the winter landscape."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 3,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

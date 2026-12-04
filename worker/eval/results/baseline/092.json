@@ -1,0 +1,92 @@
+{
+	"id": 92,
+	"prompt": "A street cat follows the stranger curiously",
+	"ranAt": "2026-11-10T14:27:05.881Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 6767,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 183,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "見知らぬ人",
+				"kana": "みしらぬひと"
+			},
+			{
+				"ja": "ついてく猫",
+				"kana": "ついてくねこ"
+			},
+			{
+				"ja": "尻尾は疑問",
+				"kana": "おのはぎもん"
+			},
+			{
+				"ja": "夕暮れの道",
+				"kana": "ゆうぐれのみち"
+			},
+			{
+				"ja": "影二つ重ね",
+				"kana": "かげふたつかさね"
+			}
+		],
+		"translation": [
+			"A stranger passes by",
+			"A cat follows close behind",
+			"Its tail a question mark",
+			"Down the twilight street they go",
+			"Two shadows merging into one"
+		],
+		"note": "The cat's upright tail mirrors a question mark, embodying its silent curiosity toward the unknown walker at dusk."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

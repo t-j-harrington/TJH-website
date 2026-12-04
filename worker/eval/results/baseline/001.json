@@ -1,0 +1,92 @@
+{
+	"id": 1,
+	"prompt": "An old fisherman mends the net patiently",
+	"ranAt": "2026-10-29T16:04:54.439Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4179,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 259,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "老漁師",
+				"kana": "おられいし"
+			},
+			{
+				"ja": "網を編む",
+				"kana": "あみをあむ"
+			},
+			{
+				"ja": "静かに",
+				"kana": "しずかに"
+			},
+			{
+				"ja": "波音聞きつつ",
+				"kana": "なみおとききつつ"
+			},
+			{
+				"ja": "心の糸",
+				"kana": "こころのいと"
+			}
+		],
+		"translation": [
+			"The ancient fisherman",
+			"Mends the net",
+			"Quietly",
+			"Listening to wave sounds",
+			"Threads of the heart"
+		],
+		"note": "The poem juxtaposes the physical act of mending with the fisherman's inner patience and connection to the sea."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 4,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

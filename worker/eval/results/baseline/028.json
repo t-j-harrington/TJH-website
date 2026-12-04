@@ -1,0 +1,33 @@
+{
+	"id": 28,
+	"prompt": "A nurse holds the newborn tenderly",
+	"ranAt": "2026-10-29T16:11:15.212Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 16017,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\": [{\"ja\": \"看護師が\", \"kana\": \"かんごしが\"}, {\"ja\": \"抱く小さな命\", \"kana\": \"だくちいさないのち\"}, {\"ja\": \"春の朝、\", \"kana\": \"はるのあさ、\"}, {\"ja\": \"温かな手のひら\", \"kana\": \"あたたかなてのひら\"}, {\"ja\": \"光と静寂、\", \"kana\": \"ひかりとせいじゃく、\"}, {\"ja\": \"命の息吹、\", \"kana\": \"いのちのいきぶき、\"}, {\"ja\": \"新たな命、\", \"kana\": \"あらたないのち、\"}, {\"ja\": \"優しく育まれ、\", \"kana\": \"やさしくそだまれ、\"}, {\"ja\": \"未来へと、\", \"kana\": \"みらいへと、\"}, {\"ja\": \"希望の光、\", \"kana\": \"きぼうのひかり、\"}, {\"ja\": \"静かに、\", \"kana\": \"しずかに、\"}, {\"ja\": \"愛の継承、\", \"kana\": \"あいのけいしょう、\"}, {\"ja\": \"歩み始める。\", \"kana\": \"あゆみはじめる。\"}, {\"transl"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free stop {\"lines\": [{\"ja\": \"看護師が\", \"kana\": \"かんごしが\"}, {\"ja\": \"抱く小さな命\", \"kana\": \"だくちいさないのち\"}, {\"ja\": \"春の朝、\", \"kana\": \"はるのあさ、\"}, {\"ja\": \"温かな手のひら\", \"kana\": \"あたたかなてのひら\"}, {\"ja\": \"光と静寂、\", \"kana\": \"ひかりとせいじゃく、\"}, {\"ja\": \"命の息吹、\", \"kana\": \"いのちのいきぶき、\"}, {\"ja\": \"新たな命、\", \"kana\": \"あらたないのち、\"}, {\"ja\": \"優しく育まれ、\", \"kana\": \"やさしくそだまれ、\"}, {\"ja\": \"未来へと、\", \"kana\": \"みらいへと、\"}, {\"ja\": \"希望の光、\", \"kana\": \"きぼうのひかり、\"}, {\"ja\": \"静かに、\", \"kana\": \"しずかに、\"}, {\"ja\": \"愛の継承、\", \"kana\": \"あいのけいしょう、\"}, {\"ja\": \"歩み始める。\", \"kana\": \"あゆみはじめる。\"}, {\"transl"
+	]
+}

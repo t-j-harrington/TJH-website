@@ -1,0 +1,92 @@
+{
+	"id": 96,
+	"prompt": "A conductor waves the baton energetically",
+	"ranAt": "2026-11-10T14:28:54.983Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5658,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 178,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "指揮棒",
+				"kana": "しきぼうを"
+			},
+			{
+				"ja": "振り上げれば",
+				"kana": "ふりあげれば"
+			},
+			{
+				"ja": "音の海",
+				"kana": "おとのうみ"
+			},
+			{
+				"ja": "一気に立ちて",
+				"kana": "いっきにたちて"
+			},
+			{
+				"ja": "響き渡る",
+				"kana": "ひびきわたる"
+			}
+		],
+		"translation": [
+			"The baton rises",
+			"Lifted high in the conductor's hand",
+			"A sea of sound awakes",
+			"Standing all at once, alive",
+			"Resounding through the hall"
+		],
+		"note": "The poem captures the moment the conductor's upward gesture summons the orchestra into a unified, surging wave of sound."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 3,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,35 @@
+{
+	"id": 63,
+	"prompt": "The earthquake shakes the old house violently",
+	"ranAt": "2026-11-10T14:20:10.272Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 31189,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "recursive/flint-v1.0:free",
+	"usage": null,
+	"reasoningChars": 8204,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "recursive/flint-v1.0:free",
+		"finishReason": "length",
+		"rawContent": ""
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output recursive/flint-v1.0:free length "
+	]
+}

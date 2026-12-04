@@ -1,0 +1,33 @@
+{
+	"id": 57,
+	"prompt": "The cook slices the daikon precisely",
+	"ranAt": "2026-11-10T14:17:41.536Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3845,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3.5-lightning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"調理師は大根を斬る精きに\",\"kana\":\"ちょうりしはだいこんをきるせきに\"},{\"ja\":\"光る刃先夕暮れどき\",\"kana\":\"ひかるはさきゆうぐれどき\"},{\"ja\":\"雪のような白さ瞬く\",\"kana\":\"ゆきのようなまばたき\"},{\"ja\":\"刻む音は料理のリズム\",\"kana\":\"きざむおとはりょうりのりずむ\"},{\"ja\":\"味を決める一刀の重み\",\"kana\":\"あじをきめるいっとうのおもさ\"},{\"ja\":\"包丁の舞は静かに終わる\",\"kana\":\"ほうちょうのまいしずかにおわる\"},{\"ja\":\"\",\"kana\":\"\"}],\"translation\":[\"The chef slices daikon with sharp precision\",\"The glowing blade at twilight's hour\",\"White as snow, it blinks in light\",\"The sound of cutting, rhythm of the meal\",\"One decisive stroke decides"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3.5-lightning:free stop {\"lines\":[{\"ja\":\"調理師は大根を斬る精きに\",\"kana\":\"ちょうりしはだいこんをきるせきに\"},{\"ja\":\"光る刃先夕暮れどき\",\"kana\":\"ひかるはさきゆうぐれどき\"},{\"ja\":\"雪のような白さ瞬く\",\"kana\":\"ゆきのようなまばたき\"},{\"ja\":\"刻む音は料理のリズム\",\"kana\":\"きざむおとはりょうりのりずむ\"},{\"ja\":\"味を決める一刀の重み\",\"kana\":\"あじをきめるいっとうのおもさ\"},{\"ja\":\"包丁の舞は静かに終わる\",\"kana\":\"ほうちょうのまいしずかにおわる\"},{\"ja\":\"\",\"kana\":\"\"}],\"translation\":[\"The chef slices daikon with sharp precision\",\"The glowing blade at twilight's hour\",\"White as snow, it blinks in light\",\"The sound of cutting, rhythm of the meal\",\"One decisive stroke decides"
+	]
+}

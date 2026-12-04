@@ -10,10 +10,12 @@
 	// Served on a subdomain of the site, since its DNS is already on Cloudflare. Wrangler creates the DNS record on deploy.
 	"routes": [{ "pattern": "tanka-api.tjharrington.co.uk", "custom_domain": true }],
 	"vars": {
-		// OpenRouter model IDs, comma-separated: each is tried in turn if the one before is unavailable. Gemma is first
-		// because it's multilingual and doesn't reason by default; openrouter/free (any free model, but every free model
-		// can reason, so they're slower and use more tokens) is the last resort. A cheap paid model can go here too.
-		"MODEL": "google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free,openrouter/free",
+		// OpenRouter model IDs, comma-separated, at most 3 (OpenRouter's limit): each is tried in turn if the one before is
+		// unavailable. Chosen from a 100-prompt eval (worker/eval/results/baseline/): free models that write Japanese, allow
+		// reasoning to be switched off, and returned valid JSON most often. Nemotron Ultra got closest to 5-7-5-7-7.
+		// Not openrouter/free: it picks any free model, including a safety classifier and models that require reasoning,
+		// which caused 29 of the baseline's 39 failures. Keep every entry ":free" to stay free.
+		"MODEL": "nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-lightning:free",
 		// Includes hidden reasoning tokens. Free reasoning models used up budgets of 400 and then 1,200 tokens thinking and
 		// returned no poem, so this leaves room for both. Free models cost nothing per token; the cost is waiting time.
 		"MAX_TOKENS": "4000",

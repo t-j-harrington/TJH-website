@@ -1,0 +1,92 @@
+{
+	"id": 70,
+	"prompt": "A lover reads the message twice",
+	"ranAt": "2026-11-10T14:21:55.792Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3422,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": {
+		"completionTokens": 249,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "恋人 手紙 読み返す",
+				"kana": "こいびと てがみ よみかえす"
+			},
+			{
+				"ja": "二度とげる想い",
+				"kana": "にどとげるおもい"
+			},
+			{
+				"ja": "言葉にならぬ 思ひ",
+				"kana": "ことばにならぬ おもひ"
+			},
+			{
+				"ja": "指が動くまで 再び",
+				"kana": "ゆびがうごくまでも ふたたび"
+			},
+			{
+				"ja": "心に刻む 二度目",
+				"kana": "こころにとくむ にどめ"
+			}
+		],
+		"translation": [
+			"Lover reads the letter again",
+			"The feeling repeated twice",
+			"Words fail to capture it",
+			"Until fingers move once more",
+			"Carving the second time into the heart"
+		],
+		"note": "Each repetition deepens the silent confession."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 13,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

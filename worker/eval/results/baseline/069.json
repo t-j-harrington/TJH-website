@@ -1,0 +1,35 @@
+{
+	"id": 69,
+	"prompt": "The owl watches the forest silently",
+	"ranAt": "2026-11-10T14:21:47.737Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 19545,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "liquid/lfm-3-1.7b:free",
+	"usage": null,
+	"reasoningChars": 14156,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "liquid/lfm-3-1.7b:free",
+		"finishReason": "length",
+		"rawContent": ""
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output liquid/lfm-3-1.7b:free length "
+	]
+}

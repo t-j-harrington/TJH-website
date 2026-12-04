@@ -1,0 +1,33 @@
+{
+	"id": 18,
+	"prompt": "A dog guards the gate faithfully",
+	"ranAt": "2026-10-29T16:08:57.094Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5608,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "xingchen-agi/xing4.0-29b-a4b:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "xingchen-agi/xing4.0-29b-a4b:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"門守りし忠犬\",\"kana\":\" もんもりしいちゅうけん\"}],\"translation\":[\"The faithful dog guards the gate\",\"it stands firm and waits there\",\"still and watchful at the gate\",\"a loyal guardian by the entrance\",\"faithful to the gate it stays\"],\"note\":\"The tanka focuses on the dog's quiet, enduring vigilance rather than action. The phrase '門守りし' (gate-guarding) carries a gentle weight of loyalty, evoking the classical bond between a faithful animal and its master.\"}"
+	},
+	"workerLogs": [
+		"invalid output xingchen-agi/xing4.0-29b-a4b:free stop {\"lines\":[{\"ja\":\"門守りし忠犬\",\"kana\":\" もんもりしいちゅうけん\"}],\"translation\":[\"The faithful dog guards the gate\",\"it stands firm and waits there\",\"still and watchful at the gate\",\"a loyal guardian by the entrance\",\"faithful to the gate it stays\"],\"note\":\"The tanka focuses on the dog's quiet, enduring vigilance rather than action. The phrase '門守りし' (gate-guarding) carries a gentle weight of loyalty, evoking the classical bond between a faithful animal and its master.\"}"
+	]
+}

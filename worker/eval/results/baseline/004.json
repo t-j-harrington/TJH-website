@@ -1,0 +1,33 @@
+{
+	"id": 4,
+	"prompt": "A tired student reads the letter slowly",
+	"ranAt": "2026-10-29T16:05:54.560Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3426,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\": [{\"ja\": \"疲れた学生\", \"kana\": \"あやしたがくせい\"}, {\"ja\": \"手紙をゆっくり読む\", \"kana\": \"てがみをゆっくりよむ\"}, {\"ja\": \"春の雨が\", \"kana\": \"はるのあめが\"}, {\"ja\": \"窓辺で静かに\", \"kana\": \"まどべでしずかに\"}, {\"ja\": \"心に染みる\", \"kana\": \"こころにしみる\"}], \"translation\": [\"A weary student, slow to read the letter\", \"Spring rain falls softly by the window\", \"Quietly, the heart absorbs its meaning\"], \"note\": \"The rain symbolizes the quiet, lingering emotions the student feels while reading.\"}"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free stop {\"lines\": [{\"ja\": \"疲れた学生\", \"kana\": \"あやしたがくせい\"}, {\"ja\": \"手紙をゆっくり読む\", \"kana\": \"てがみをゆっくりよむ\"}, {\"ja\": \"春の雨が\", \"kana\": \"はるのあめが\"}, {\"ja\": \"窓辺で静かに\", \"kana\": \"まどべでしずかに\"}, {\"ja\": \"心に染みる\", \"kana\": \"こころにしみる\"}], \"translation\": [\"A weary student, slow to read the letter\", \"Spring rain falls softly by the window\", \"Quietly, the heart absorbs its meaning\"], \"note\": \"The rain symbolizes the quiet, lingering emotions the student feels while reading.\"}"
+	]
+}

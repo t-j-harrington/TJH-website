@@ -1,0 +1,96 @@
+{
+	"id": 72,
+	"prompt": "A child counts the stars sleepily",
+	"ranAt": "2026-11-10T14:22:22.914Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 15014,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 195,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "ふわふわと",
+				"kana": "ふわふわと"
+			},
+			{
+				"ja": "星を数えて",
+				"kana": "ほしを数えて"
+			},
+			{
+				"ja": "まどろんで",
+				"kana": "まどろんで"
+			},
+			{
+				"ja": "目を閉じれば",
+				"kana": "目を閉じれば"
+			},
+			{
+				"ja": "夜の夢のなか",
+				"kana": "よるのゆめのなか"
+			}
+		],
+		"translation": [
+			"Drifting softly",
+			"Counting the stars",
+			"Drowsy now",
+			"Closing my eyes",
+			"Into the night's dreamland"
+		]
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 5,
+			"nonKana": [
+				"数"
+			],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 4,
+			"nonKana": [
+				"目",
+				"閉"
+			],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

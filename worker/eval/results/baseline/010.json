@@ -1,0 +1,94 @@
+{
+	"id": 10,
+	"prompt": "A crow steals the persimmon boldly",
+	"ranAt": "2026-10-29T16:07:02.882Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5932,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 187,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "烏が柿を",
+				"kana": "からすがかきを"
+			},
+			{
+				"ja": "大胆に盗んでゆく",
+				"kana": "だいたんにぬんでゆく"
+			},
+			{
+				"ja": "秋の空に",
+				"kana": "あきのそらに"
+			},
+			{
+				"ja": "黒い翼を広げ",
+				"kana": "くろい翼をひろげ"
+			},
+			{
+				"ja": "木の実の重さを",
+				"kana": "きのみのおささを"
+			}
+		],
+		"translation": [
+			"A crow steals the persimmon boldly",
+			"With bold wings in the autumn sky",
+			"Spreading its dark wings",
+			"The weight of the fruit in its beak",
+			"A thief of the harvest’s bounty"
+		],
+		"note": "The tanka captures the crow's audacious act against the backdrop of autumn, using the contrast of black wings and the ripe persimmon to evoke a sense of fleeting natural drama."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [
+				"翼"
+			],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

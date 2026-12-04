@@ -1,0 +1,33 @@
+{
+	"id": 73,
+	"prompt": "The ferryman crosses the river daily",
+	"ranAt": "2026-11-10T14:22:30.180Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3184,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "nvidia/nemotron-3.5-lightning:free",
+	"usage": null,
+	"reasoningChars": 0,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "nvidia/nemotron-3.5-lightning:free",
+		"finishReason": "stop",
+		"rawContent": "{\"lines\":[{\"ja\":\"渡しや 日の出や 過ぐるらん\\n\",\"kana\":\"わしや ひのでや すごるらん\"},{\"ja\":\"川の流れ 絶えることなく\\n\",\"kana\":\"かわのながれ たえることなく\"},{\"ja\":\"漕ぐ音や 遠くに 響く\\n\",\"kana\":\"こぐおとや とくに ひびく\"},{\"ja\":\"客も知らず 影のみ 移る\\n\",\"kana\":\"きゃくもしらず かげのみ うつる\"},{\"ja\":\"渡る人も やがて 旅立つ\\n\",\"kana\":\"わたるひとも ゆたびたつ\"}],\"translation\":[\"Morning sun rises, the ferryman crosses over,\\nThe river flows on, never ceasing,\\nThe oar's sound echoes far away,\\nOnly shadows move, the客 unaware,\\nTravelers eventually depart on their journey.\"],\"note\":\"The ferryman's daily cross"
+	},
+	"workerLogs": [
+		"invalid output nvidia/nemotron-3.5-lightning:free stop {\"lines\":[{\"ja\":\"渡しや 日の出や 過ぐるらん\\n\",\"kana\":\"わしや ひのでや すごるらん\"},{\"ja\":\"川の流れ 絶えることなく\\n\",\"kana\":\"かわのながれ たえることなく\"},{\"ja\":\"漕ぐ音や 遠くに 響く\\n\",\"kana\":\"こぐおとや とくに ひびく\"},{\"ja\":\"客も知らず 影のみ 移る\\n\",\"kana\":\"きゃくもしらず かげのみ うつる\"},{\"ja\":\"渡る人も やがて 旅立つ\\n\",\"kana\":\"わたるひとも ゆたびたつ\"}],\"translation\":[\"Morning sun rises, the ferryman crosses over,\\nThe river flows on, never ceasing,\\nThe oar's sound echoes far away,\\nOnly shadows move, the客 unaware,\\nTravelers eventually depart on their journey.\"],\"note\":\"The ferryman's daily cross"
+	]
+}

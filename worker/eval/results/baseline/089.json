@@ -1,0 +1,92 @@
+{
+	"id": 89,
+	"prompt": "The spring rain wakes the frogs gradually",
+	"ranAt": "2026-11-10T14:26:19.467Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 5135,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 180,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "春雨や",
+				"kana": "はるさめや"
+			},
+			{
+				"ja": "少しづつ目覚む",
+				"kana": "すこしづつさめむ"
+			},
+			{
+				"ja": "田の蛙",
+				"kana": "たのかえる"
+			},
+			{
+				"ja": "一声また一声",
+				"kana": "ひとこえまたひとこえ"
+			},
+			{
+				"ja": "夜が明けゆく",
+				"kana": "よがあけゆく"
+			}
+		],
+		"translation": [
+			"spring rain falls",
+			"little by little they wake",
+			"the paddy frogs",
+			"one croak then another",
+			"night breaks into dawn"
+		],
+		"note": "The poem follows the gradual awakening of frogs in a rice paddy as persistent spring rain transitions the night into morning."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 6,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 2,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

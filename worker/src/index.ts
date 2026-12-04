@@ -126,7 +126,7 @@ async function readPrompt(request: Request): Promise<{ prompt: string } | { erro
 	return { prompt: trimmed };
 }
 
-/** Calls OpenRouter with streaming on. Returns the open stream, or a failure if OpenRouter refused the request. */
+/** Calls OpenRouter with streaming on. Returns the open stream, or null if OpenRouter refused the request. */
 async function callOpenRouter(prompt: string, env: Env, signal: AbortSignal): Promise<Response | null> {
 	try {
 		const upstream = await fetch(OPENROUTER_URL, {
@@ -148,8 +148,8 @@ async function callOpenRouter(prompt: string, env: Env, signal: AbortSignal): Pr
 				temperature: Number(env.TEMPERATURE),
 				response_format: { type: 'json_object' },
 				// Turn thinking off. Reasoning tokens count against max_tokens, and free reasoning models spent whole budgets
-				// (up to 4,000 tokens, two minutes) thinking without writing a line. 14 of the 16 free models allow this; the
-				// two that require reasoning reject it, so OpenRouter falls through to another model.
+				// (up to 4,000 tokens, two minutes) thinking without writing a line. Every model in MODEL allows this; models
+				// that require reasoning reject the whole request instead, so don't add them.
 				reasoning: { effort: 'none' },
 				stream: true,
 			}),

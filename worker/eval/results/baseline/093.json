@@ -1,0 +1,35 @@
+{
+	"id": 93,
+	"prompt": "The blacksmith hammers the blade rhythmically",
+	"ranAt": "2026-11-10T14:28:00.433Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 50496,
+	"ok": false,
+	"failureReason": "bad_output",
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": null,
+	"reasoningChars": 10539,
+	"tanka": null,
+	"mora": null,
+	"moraLinesMatching": null,
+	"perfectPattern": false,
+	"failure": {
+		"model": "dots-studio/dots-3-note-preview:free",
+		"finishReason": "length",
+		"rawContent": ""
+	},
+	"workerLogs": [
+		"upstream error 400 {\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}",
+		"retrying with reasoning allowed",
+		"invalid output dots-studio/dots-3-note-preview:free length "
+	]
+}

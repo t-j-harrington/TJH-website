@@ -1,0 +1,92 @@
+{
+	"id": 88,
+	"prompt": "A fisherman hauls the catch wearily",
+	"ranAt": "2026-11-10T14:26:10.245Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 3350,
+	"ok": true,
+	"failureReason": null,
+	"model": "cohere/north-mini-code:free",
+	"usage": {
+		"completionTokens": 224,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "漁師が疲れを",
+				"kana": "りょうしがかれを"
+			},
+			{
+				"ja": "夜の海に網を",
+				"kana": "よのうみにあみを"
+			},
+			{
+				"ja": "重く引き上げる",
+				"kana": "おもくひきあげる"
+			},
+			{
+				"ja": "影がざわめく",
+				"kana": "かげがざわめく"
+			},
+			{
+				"ja": "静寂の底に",
+				"kana": "せいちゃくのそこに"
+			}
+		],
+		"translation": [
+			"The fisherman lifts the net with weary hands",
+			"Night's sea swallows the weight of the catch",
+			"Heavy lines groan under the load",
+			"Shadows stir in the deep silence",
+			"Beneath the stillness, something sighs"
+		],
+		"note": "The poem captures the fatigue of labor and the restless depths of the ocean."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 7,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 1,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

@@ -1,0 +1,92 @@
+{
+	"id": 8,
+	"prompt": "A grandmother folds the kimono lovingly",
+	"ranAt": "2026-10-29T16:06:36.266Z",
+	"config": {
+		"models": [
+			"google/gemma-4-31b-it:free",
+			"google/gemma-4-26b-a4b-it:free",
+			"openrouter/free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 4952,
+	"ok": true,
+	"failureReason": null,
+	"model": "dots-studio/dots-3-note-preview:free",
+	"usage": {
+		"completionTokens": 209,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "祖母が着物を丁寧にたたむ",
+				"kana": "ばばあがきものをていねいたたむ"
+			},
+			{
+				"ja": "朝日が差す窓の側で",
+				"kana": "あさひがさすまどのかわで"
+			},
+			{
+				"ja": "布の香りに包まれ",
+				"kana": "ぬののかおりにかまれ"
+			},
+			{
+				"ja": "昔の夢がふわっと",
+				"kana": "むかしのゆめがふわっと"
+			},
+			{
+				"ja": "静かな朝の時間",
+				"kana": "しずかなあさのじかん"
+			}
+		],
+		"translation": [
+			"The grandmother folds the kimono carefully",
+			"By the window where the morning sun shines",
+			"Wrapped in the scent of fabric",
+			"Old dreams drift softly",
+			"In the quiet morning hours"
+		],
+		"note": "The poem captures a tender, domestic moment. The act of folding a kimono becomes a ritual of memory and care, connecting the present with the past through the sensory details of light and fabric scent."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 15,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 12,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 5,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 11,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 10,
+			"nonKana": [],
+			"matches": false
+		}
+	],
+	"moraLinesMatching": 0,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}

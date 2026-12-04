@@ -1,0 +1,93 @@
+{
+	"id": 12,
+	"run": "curated-models",
+	"prompt": "A young couple crosses the bridge shyly",
+	"ranAt": "2026-11-10T14:36:39.894Z",
+	"config": {
+		"models": [
+			"nvidia/nemotron-3-ultra-550b-a55b:free",
+			"nvidia/nemotron-3.5-super-vl:free",
+			"nvidia/nemotron-3.5-lightning:free"
+		],
+		"maxTokens": 4000,
+		"temperature": 0.7
+	},
+	"httpStatus": 200,
+	"durationMs": 8840,
+	"ok": true,
+	"failureReason": null,
+	"model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+	"usage": {
+		"completionTokens": 191,
+		"reasoningTokens": 0
+	},
+	"reasoningChars": 0,
+	"tanka": {
+		"lines": [
+			{
+				"ja": "春の橋",
+				"kana": "はるのはし"
+			},
+			{
+				"ja": "二人並びて",
+				"kana": "ふたりなみびて"
+			},
+			{
+				"ja": "渡る影",
+				"kana": "わたるかげ"
+			},
+			{
+				"ja": "寄り添う指先",
+				"kana": "よりそうゆびさき"
+			},
+			{
+				"ja": "触れぬ距離かな",
+				"kana": "ふれぬきょりかな"
+			}
+		],
+		"translation": [
+			"Spring bridge —",
+			"side by side the two of them",
+			"crossing, their shadows",
+			"fingertips leaning close",
+			"a distance untouched"
+		],
+		"note": "The poem captures the delicate tension of a young couple on a spring bridge: their shadows merge and fingertips almost brush, yet a shy, unspoken gap remains between them."
+	},
+	"mora": [
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 5,
+			"count": 5,
+			"nonKana": [],
+			"matches": true
+		},
+		{
+			"target": 7,
+			"count": 8,
+			"nonKana": [],
+			"matches": false
+		},
+		{
+			"target": 7,
+			"count": 7,
+			"nonKana": [],
+			"matches": true
+		}
+	],
+	"moraLinesMatching": 4,
+	"perfectPattern": false,
+	"failure": null,
+	"workerLogs": []
+}
